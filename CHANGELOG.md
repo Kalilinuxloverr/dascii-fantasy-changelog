@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.35 · 2026-11-28
+
+**Für Spieler:** Es gibt eine Uhr. Ein Tag dauert 24 Minuten. Mutter Ilsa gibt dir beim ersten Gespräch ihre Taschenuhr, ab dann steht die Zeit oben in der Mitte. Wer schon weiter ist, hat die Uhr bereits. Schlafen springt auf sechs Uhr am nächsten Morgen.
+
+the clock. Game time, one minute to each second of play, a day in 24 minutes, starting at seven in the evening. Mother Ilsa gives her pocket watch at the first talk, with a sentence of its own; from then on the hour stands at the head of the screen. A knight who has spoken with her before has the watch on loading. Sleeping jumps to six the next morning. A guest sees the host's clock. Selftest: clock
+
 ## v1.34 · 2026-11-28
 
 **Für Spieler:** In jedem Fenster wandert jetzt eine Auswahl mit den Pfeiltasten oder W und S, E oder Enter nimmt sie. Lange Listen rollen. Bündel, Tagebuch, Karte, Können und Auszeichnungen sind ein Buch mit Reitern: Q und R blättern. Der Startbildschirm hat „Weiter“ für den zuletzt gespielten Ritter. Jeder Ritter zeigt, wie viel der Geschichte er hinter sich hat und wie lange er gespielt wurde.
