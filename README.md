@@ -4,10 +4,10 @@ Ein dunkles Märchen aus Zeichen: ein gefallener Ritter, erloschene Flammen und 
 
 **Spielen:** https://dascii-fantasy.vercel.app
 
-Dev: Leon Fröhlich · noch Beta · v1.43
+Dev: Leon Fröhlich · noch Beta · v1.44
 
 Der Code ist privat. Hier steht nur, was sich geändert hat: [CHANGELOG.md](CHANGELOG.md)
 
 ## Zähler
 
-**1133 Nachrichten** bisher: 100 von Leon, 1033 von Claude (Stand 28.11.2026).
+**1145 Nachrichten** bisher: 100 von Leon, 1045 von Claude (Stand 28.11.2026).
