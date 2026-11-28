@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.48 · 2026-11-28
+
+**Für Spieler:** Im Krähenhain halten Morwen und Hanno Stunden: Die Hexe schläft den Vormittag in ihrer Hütte, der Jäger geht früh hinaus und abends in seine Hütte. Wer daheim ist, dem klopfst du an. Sev hält nachts am Feuer bei den Gräbern Wache, Hamund am Leuchtfeuer, Schwester Odila betet Tag und Nacht in der Abtei: Sie sind immer zu finden.
+
+the Crowgrove keeps hours too. Morwen sleeps the morning away in her hut and Hanno goes out at five and home at nine; at their doors you knock. Sev keeps the graves at his fire by night, Hamund the light, Odila prays in the abbey: they stay and can always be found. Stage 5 is done but for windows that warm when someone comes home. Selftest: npcs every hour for Morwen and Hanno
+
 ## v1.47 · 2026-11-28
 
 **Für Spieler:** Drei Häuser in Aschenfurt kannst du betreten: Ilsas Haus mit Herd und Bett, Branns Schmiede mit Esse, Amboss und Speerwand, Heddas Laden mit Regalen und Theke. Sie sind aus Räumen gebaut wie dein eigenes, die Tür geht auf, wenn du kommst. Brann schmiedet drinnen, Hedda handelt in ihrem Laden, und nachts findest du die drei in ihren Häusern statt hinter verschlossener Tür. In Räumen wächst kein Gras mehr durch die Dielen.
