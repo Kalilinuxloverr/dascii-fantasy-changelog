@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.56 · 2026-11-28
+
+**Für Spieler:** Die Klingen in deiner Hand haben einen harten Grat, eine sichtbare Kehlung und glänzen gleichmäßig statt in Querstreifen. Büsche und Efeu an den Ruinen sind zerzauste Blattmassen statt glatter Kugeln. Rosen und die Blumen in Urnen und Mauern blühen in runden Kelchen mit goldenem Herz.
+
+a blade with a ridge, bushes and blossoms. The blade in the hand is faceted (its diamond section shaded flat, so the ridge is a line of light), its fuller is visible on both faces (it lay inside the blade), and polished steel shines evenly (gloss and mirror no longer follow the brushed grain, which made bands across). Bushes, rose bushes and the ivy on ruin posts, arches, walls and the urn are ragged clumps instead of smooth balls, with as many faces as before. Blossoms are round cups with a golden heart (bloom), set on the leaves.
+
 ## v1.55 · 2026-11-28
 
 **Für Spieler:** Ego-Sicht schärfer: Alle gemalten Oberflächen (Stein, Holz, Rinde, Laub, Gras, Stoff, Stahl) haben die doppelte Auflösung. Gemalt wird Schicht für Schicht in ruhigen Momenten, damit nichts ruckelt. Die Bestenliste nimmt deine Zeit mit, wenn du dein Konto umbenennst, und gibt sie frei, wenn du es löschst. Dorfleute bleiben nicht mehr vor einem Hindernis stehen, bis die nächste Stunde schlägt.
