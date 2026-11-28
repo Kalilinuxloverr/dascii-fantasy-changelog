@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.25 · 2026-11-28
+
+**Für Spieler:** Fest ist nur noch, was wirklich im Weg steht: Bäume blocken mit dem Stamm, nicht mehr mit der ganzen Krone. Im Krähenhain sind damit rund 94 % des Lands begehbar, vorher waren es an manchen Stellen nur 64 %. Büsche sind keine Wand mehr, man streift hindurch und wird etwas langsamer. Umgestürzte Stämme liegen seltener im Weg. Unter niedrigen Dächern, Vordächern und Erkern kann man nicht mehr stehen, der Ritter steckt also nicht mehr im Dach. Fichten haben jetzt einen kahlen Stamm bis über Kopfhöhe.
+
+only what really stands in the way is solid. A thing's footprint is now what it covers between knee and head, cut exactly: a tree blocks with its trunk (a spruce was as wide as a hut, because its lowest boughs were measured as a wall), a roof or a jetty lower than the knight's head blocks, so he no longer stands in a roof. Bushes are no wall, you brush through them a little slower; fallen trunks lie in the way a third as often. The spruce has a bare trunk up past head height, its crown above. Of the land of the Crowgrove 94 % can be walked where it was 64 to 83. The workshop can show the footprints. Selftest: feet, roofs, and in places no pocket nobody can reach and no way much longer than it looks
+
 ## v1.24 · 2026-11-28
 
 **Für Spieler:** Das versteckte Werkstatt-Menü ist jetzt mit einem Passwort verschlossen.
