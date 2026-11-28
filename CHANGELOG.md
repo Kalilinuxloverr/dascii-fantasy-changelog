@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.42 · 2026-11-28
+
+**Für Spieler:** Nach dem Ende der Geschichte zieht die Sonne einen Bogen über den Himmel: Sie geht im Osten auf, steht mittags hoch und sinkt im Westen. Morgens und abends dämmert es über zwei Stunden. Der Horizont glüht rot, die Wolken brennen orange, die Sterne ziehen langsam auf oder verblassen, das Licht wird warm und schwach.
+
+the sun's arc and the twilight. After the end of the story the day is a share (dayNow, 0 to 1) and the sun a direction (sunDirNow) from the clock: it rises from five and stands at seven, sinks from seven in the evening and is gone at nine, crossing from east over the north side of the sky to west. The sky shader blends day and night instead of switching (clouds, the afterglow, stars, the far mountains lit from the sun's side), and DUSK burns the horizon where the sun stands and the clouds orange. Light, its direction and colour (a low sun weaker and redder), the haze, the fog cap, fires and the night of the letter views all glide with it. Selftest: clock watches five, six, seven, noon, seven, eight and nine o'clock
+
 ## v1.41 · 2026-11-28
 
 **Für Spieler:** Schlägst du nach einem Baum oder Fels und ist nichts Feindliches in Reichweite, nimmt der Ritter Beil oder Hacke in die Hand statt der Klinge, in allen Ansichten. Steinbeil, Eisenaxt und die drei Hacken sehen verschieden aus.
