@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.29 · 2026-11-28
+
+**Für Spieler:** Die Bildansicht sieht aus wie die Bilder, nach denen sie gemacht ist: ein heller Sternennebel über dem ganzen Himmel, rotes Glühen am Horizont, Dunst, in dem ferne Bäume zu Schattenrissen werden, grauer Stein statt violetter Klötze. Auf der Wiese steht Gras, das sich im Wind bewegt. Die Klinge ist blanker Stahl, die Laterne leuchtet von innen. Der Morgen nach der Geschichte war überbelichtet. Er hat jetzt einen eigenen Himmel und eigenes Licht.
+
+the picture view after its pictures. The sky is the brightest thing in it: a nebula across the whole of it, curdled into small billows, stars that are round and fine at any size of picture, a red afterglow low over the land. The haze lies on the ground and is laid over the painted surface (it lay under it), so what stands far off is a shape in the haze and the foot of a tree is lost before its top. Light with a form: the moon from behind the left shoulder, a face turned to the eye lighter than the one beside it, what lies open to the sky takes its colour. Stone is grey and dressed smooth, its joints lighter, its blocks smaller; the relief of every surface is taken per pixel (it came in blocks of two by two and made roughcast of every wall). Grass stands on the meadow in tufts and leans in the wind, from the level medium up. Blades are polished steel (they wore the rings of mail), the lantern's panes glow from the flame behind them. The morning after the story has a sky and a light of its own: it was burnt out. The picture is softer, its shadows less violet. Selftest: look, red on v1.28, green now
+
 ## v1.28 · 2026-11-28
 
 **Für Spieler:** Die Bildansicht ist schärfer und hat glatte Kanten. Neu gibt es die Grafikstufe „ultra“: jeder Pixel eines Retina-Bildschirms. Wenn es ruckelt, wird zuerst nur die Bildansicht etwas kleiner gerechnet. Die Einstellungen zeigen dann, mit wie viel Prozent sie gerade läuft.
