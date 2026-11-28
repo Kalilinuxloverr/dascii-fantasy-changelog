@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.34 · 2026-11-28
+
+**Für Spieler:** In jedem Fenster wandert jetzt eine Auswahl mit den Pfeiltasten oder W und S, E oder Enter nimmt sie. Lange Listen rollen. Bündel, Tagebuch, Karte, Können und Auszeichnungen sind ein Buch mit Reitern: Q und R blättern. Der Startbildschirm hat „Weiter“ für den zuletzt gespielten Ritter. Jeder Ritter zeigt, wie viel der Geschichte er hinter sich hat und wie lange er gespielt wurde.
+
+the windows, first part. In every window a mark wanders with the arrow keys or W and S, and E or Enter takes what it stands on; in a talk it only appears once it is moved, so tapping E through the words never answers a question by accident; a window drawn anew after a choice keeps its mark; long lists roll. Bundle, journal, map, prowess and achievements are the leaves of one book: a row of tabs at the head of each, Q and R turn. The journal tells how much of the main story is behind you, read from the list of the main quests itself. The title has a line to go on with the knight played last (place, share of the story, time played, version), every knight in the list shows share and time, and a knight from before the rebuild who is still at the beginning is told that a new one sees all that is new. The map fits a small window (it ran over the lower rim). Selftest: menus
+
 ## v1.33 · 2026-11-28
 
 **Für Spieler:** In keiner Kamerafahrt ist mehr das Ende der Welt zu sehen: Das Land läuft hinter dem Bekannten weiter, an der Küste reicht das Meer bis zum Horizont.
