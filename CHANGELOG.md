@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.66 · 2026-11-28
+
+**Für Spieler:** Unter dem Blutmond liegt ein roter Rand um das Bild, auch in den Ansichten von oben. Am Handy hochkant passen alle Fenster auf den Schirm, auch der Laden mit roten Preisen und der Hinweis beim ersten Start. Im Mehrspieler: Ein Gast liest nicht die Post des Gastgebers, bekommt keinen eigenen Abendbesuch, und ein Ortswechsel des Gastgebers beendet den Fotomodus sauber. Ein Abendbesuch, der beginnt, während du unterwegs bist, steht trotzdem richtig in deinem Haus.
+
+what the review of v1.55 to v1.65 found. The photo mode ends with any fade or story and its bars are cleared if something else ends it; the browser's own keys pass through; with friends a blow ends it. A co-op guest reads no post at the host's box and sees no visitor of their own. The visitor's spot is found on entering the home (it was measured in whatever place you stood). Only built pieces turned by R swap their footprint (the world's own turned things had changed). A lifted bed does not count as a house. A red rim round the picture under the blood moon, in every view. Upright phones: shop lines with a red price wrap, windows are 12 px under 420 px width, the first-start notice is in short lines. Selftest: photo, house, mail, visit, bloodmoon
+
 ## v1.65 · 2026-11-28
 
 **Für Spieler:** Abendbesuch: Hat dein Haus einen Tisch und einen Kamin, kommt an manchen Abenden zwischen sechs und zehn jemand aus Aschenfurt vorbei, Ilsa, Brann, Hedda, Jost, Mila, Fenn oder Torvin, steht bei dir am Tisch, redet ein bisschen und bringt etwas mit. Mila hängt dir ein Bild an die Wand.
