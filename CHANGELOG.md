@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.62 · 2026-11-28
+
+**Für Spieler:** Fotomodus: P (am Handy im Menü „Foto“) hält die Welt an, blendet alles aus und legt schwarze Balken mit dem Namen des Ortes darüber. Mit den Pfeiltasten richtest du den Blick aus, Enter speichert das Bild, P beendet den Modus.
+
+the photo mode. P (Photo in the touch menu) stills the world, hides everything and shows the black bars with the place's name; arrows or WASD aim the view, Enter saves a full-size PNG with the bars, the spaced name and the game's address, with a white blink; on a phone a tap takes it and ends. A story's pictures stop when another story begins or the title is called (storyGen), and any scene ends an open photo mode (found by the test: a story chain left by an earlier test section started a shot later). Selftest: photo
+
 ## v1.61 · 2026-11-28
 
 **Für Spieler:** Klaus, das Gerippe mit der Laute am Pass, singt dir auf Wunsch eine Ballade über deine eigenen Taten: wie weit du gekommen bist, wie viele Wesen du erschlagen hast, wie oft du gefallen bist, dein Haus und deine Fische. Eine Münze nimmt er gern.
