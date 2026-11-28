@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.37 · 2026-11-28
+
+**Für Spieler:** Werkzeuge in Stufen, ohne Abnutzung: Steinbeil und Eisenaxt für Bäume, Stein-, Eisen- und Kristallhacke für Fels, Erz und Kristall. Bessere Werkzeuge brauchen weniger Schläge. Brann schmiedet die eisernen, die Werkbank baut die steinernen. Bäume und Felsen gibt es in drei echten Größen. Ein großer Baum gibt 8 Holz, ein kleiner 2. Der Stumpf ist so dick wie der Baum, der dort stand. Lose Steine am Boden hebst du mit der Hand auf.
+
+tools. An axe fells trees and a pick breaks rock, each in steps and without wear: stone hatchet and iron axe (five blows, three), stone, iron and crystal pick (five, three, two; ore veins and crystal from the iron one on). The pickaxe of the story is the iron pick. Trees and rocks stand in three true sizes from their seed, in the model, in the ground they block and in the plain trees far off; a tree gives 2, 4 or 8 wood, a rock 1, 3 or 6 stone. A stump is as thick as the trunk that stood there, a birch's in white bark. Loose stones are picked up by hand. The workbench builds the stone tools, Brann forges the iron ones and, from chapter four, the crystal pick. A knight from before gets an axe by how far they are. The bundle lists the tools. Selftest: tools
+
 ## v1.36 · 2026-11-28
 
 **Für Spieler:** Nach dem Ende der Geschichte gibt es Tag und Nacht nach der Uhr: Sonne von sechs bis acht Uhr abends, danach eine Sternennacht ohne Mond. Gegner streunen dann nur noch zwischen zehn Uhr abends und fünf Uhr früh. Am Tag ist es friedlich.
