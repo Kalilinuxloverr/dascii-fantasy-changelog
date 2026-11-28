@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.33 · 2026-11-28
+
+**Für Spieler:** In keiner Kamerafahrt ist mehr das Ende der Welt zu sehen: Das Land läuft hinter dem Bekannten weiter, an der Küste reicht das Meer bis zum Horizont.
+
+no camera shot shows the end of the world. A new tool, tools/shotaudit.js, plays every shot in the picture view (the first look at each place, every boss, the coach rides, the beacon, the falling stair, the hedge, the gate of the watch, by night and by morning: 52) and reports each frame in which the rim of the ground lies in sight with less than nine tenths of haze on it. Its first run reported 26 shots. The ground is now three times as wide and deep as what is known of the land, and past each edge it goes on as the ground that lies along that edge mostly does. On the coast the wood stood on the water north and south of the map and the sea ended in a ruled line; there the sea goes on as deep sea. Second run: nothing reported
+
 ## v1.32 · 2026-11-28
 
 **Für Spieler:** Die Bildansicht hat ihren Dark-Fantasy-Ton zurück, auch am Morgen: violette Schatten, eine goldene Sonne, ein Himmel in Violett mit glühenden Wolken, sattere Farben und eine schärfere Zeichnung. In der Ferne steht jetzt Wald: Jeder Baum des Landes ist bis weit hinaus zu sehen, nichts taucht mehr auf. In der Kutsche flimmert das rote Futter nicht mehr. Holz hat keine Zebrastreifen und keine Astringe auf jedem Brett.
