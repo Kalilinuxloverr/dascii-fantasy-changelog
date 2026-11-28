@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.64 · 2026-11-28
+
+**Für Spieler:** Briefkasten (im Bauplan unter Hof): Jeden Morgen schreibt dir jemand aus dem Dorf, Grimm, Ilsa, Brann, Morwen, Mila und andere, über das, was du getan hast, manchmal mit einem kleinen Geschenk. Steht das rote Fähnchen, ist Post da.
+
+the letter box. A new piece (yard group, open from the start) with a red flag that is up when post waits. Every morning a letter: first the ones about deeds, each once and in order (Grimm as postman, Ilsa after the first flame with a stew, Brann after fifty slain, Morwen after three falls with a potion, Hedda after five fish, Jost after two rooms with seeds, Sev after the first blood moon, Fenn after Klaus' ballad, Mila after the end), else eight everyday ones in turn; at most five wait, a guest gets none. Selftest: mail
+
 ## v1.63 · 2026-11-28
 
 **Für Spieler:** Blutmond: In jeder dritten Nacht färbt sich der Himmel von zehn bis zwei Uhr blutrot, und der Mond zeigt sein rotes Gesicht. Die Wesen der Nacht schlagen härter zu, dafür lassen sie doppelt so viel Silber fallen. Zehn davon zu erschlagen, bringt eine Auszeichnung. Im Fotomodus sind deine Hände nicht mehr im Bild.
