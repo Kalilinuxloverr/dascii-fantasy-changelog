@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.55 · 2026-11-28
+
+**Für Spieler:** Ego-Sicht schärfer: Alle gemalten Oberflächen (Stein, Holz, Rinde, Laub, Gras, Stoff, Stahl) haben die doppelte Auflösung. Gemalt wird Schicht für Schicht in ruhigen Momenten, damit nichts ruckelt. Die Bestenliste nimmt deine Zeit mit, wenn du dein Konto umbenennst, und gibt sie frei, wenn du es löschst. Dorfleute bleiben nicht mehr vor einem Hindernis stehen, bis die nächste Stunde schlägt.
+
+painted surfaces at 512, and what the review found. Every layer of the picture view's array texture is 512 texels (strokes and weave stay laid out on a 256 grid, so they keep their size in the world and are only drawn finer); it is painted a layer at a time in idle moments, all at once when the picture view wants it; the shaders read the size from TEX_N. The speedrun board follows a renamed account, forgets a deleted one, hides shut ones and is rate-limited. A villager who comes no nearer to a step of the way for three seconds goes on to the next. A knock's answer comes only while the person is still in the place. The ore tips no longer name a wrong count of blows. Selftest: npcs (a step deep in a wall); mp-test: board after rename and delete
+
 ## v1.54 · 2026-11-28
 
 **Für Spieler:** Mit Freunden: Eine Lobby zeigt den Modus ihres Gastgebers. Du gehst nur in Welten, die so hart sind wie deine oder härter. Ein in Ultra-Hardcore gefallener Ritter bleibt auf allen deinen Geräten gefallen. Vier neue Auszeichnungen für das Ende in Light-Hardcore, Hardcore, Ultra-Hardcore und als Speedrun unter zwei Stunden. „Alles“ verlangt sie nicht.
