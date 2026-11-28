@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.53 · 2026-11-28
+
+**Für Spieler:** Speedrun: Ein neuer Ritter kann auf Zeit spielen. Oben läuft die Uhr des Laufs, jede Hauptquest hält eine Zwischenzeit fest, am Ende der Geschichte bleibt die Uhr stehen. Bist du angemeldet, kommt deine Zeit auf die weltweite Bestenliste. Im Startbildschirm unter B stehen die zwanzig Schnellsten und dein Platz.
+
+the speedrun and its board. A fifth mode for a new knight, as normal but against the clock: the run's time at the head of the screen, a split kept for each main quest, the clock stopped at the end of the story. Logged in, the time goes to the server (action run: from ten minutes to a hundred hours, only one's best counts) and the title shows the twenty fastest and one's own place under B (action board). Selftest: modes watches the split, the clock and its stop; mp-test the board
+
 ## v1.52 · 2026-11-28
 
 **Für Spieler:** Die Einstellungen sind in Abschnitte geordnet: Spiel, Bild, Ton und Mehr. Die Marke springt über die Überschriften, die Ziffern zählen nur die Einträge.
