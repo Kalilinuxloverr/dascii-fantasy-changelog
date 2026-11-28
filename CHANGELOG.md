@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.67 · 2026-11-28
+
+**Für Spieler:** Die Hilfe (H) nennt die Fototaste P, und die Infoseiten des Spiels erzählen vom Angeln, vom Dorfleben, den Spielmodi, dem Speedrun und dem Fotomodus.
+
+help and info pages. The help names the photo key P; the German and English info pages tell of fishing, village life, letters and visits, the game modes and speedrun, and the photo mode, and list P among the keys.
+
 ## v1.66 · 2026-11-28
 
 **Für Spieler:** Unter dem Blutmond liegt ein roter Rand um das Bild, auch in den Ansichten von oben. Am Handy hochkant passen alle Fenster auf den Schirm, auch der Laden mit roten Preisen und der Hinweis beim ersten Start. Im Mehrspieler: Ein Gast liest nicht die Post des Gastgebers, bekommt keinen eigenen Abendbesuch, und ein Ortswechsel des Gastgebers beendet den Fotomodus sauber. Ein Abendbesuch, der beginnt, während du unterwegs bist, steht trotzdem richtig in deinem Haus.
