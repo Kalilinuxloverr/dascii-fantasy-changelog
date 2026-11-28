@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.57 · 2026-11-28
+
+**Für Spieler:** Der Bauplan ist ein Katalog: Haus, Werkstätten, Garten, Hof, am Wasser, Schmuck. Neben jedem Teil sein Bild und wofür es gut ist, was dir an Material fehlt, steht in Rot. Beim Hinstellen dreht R das Teil (am Handy der Trank-Knopf). Unten steht, warum es irgendwo nicht hinpasst. „Etwas verschieben“ hebt ein gebautes Teil auf und setzt es woanders ab, mit allem, was darin liegt.
+
+the building catalog. The plan is grouped (house, workshops, garden, yard, by the water, ornament) under headings, each piece with its picture and purpose and its cost beside the name, what you lack in red; a locked spit says it comes in a bottle while fishing (it named an empty quest). While placing, R turns a piece by quarters (the potion button on a phone); a built piece keeps its turn and its footprint turns with it (blocks, yardRect). Move something lifts a built piece and sets it down elsewhere with all it holds; given up, it stays; a save made while lifted puts it back. The foot line says why a spot will not do. Selftest: house (groups, marks, turn, block, move)
+
 ## v1.56 · 2026-11-28
 
 **Für Spieler:** Die Klingen in deiner Hand haben einen harten Grat, eine sichtbare Kehlung und glänzen gleichmäßig statt in Querstreifen. Büsche und Efeu an den Ruinen sind zerzauste Blattmassen statt glatter Kugeln. Rosen und die Blumen in Urnen und Mauern blühen in runden Kelchen mit goldenem Herz.
