@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.49 · 2026-11-28
+
+**Für Spieler:** Fenster mit Bildern: Im Bauplan, bei Brann, bei Hedda und an der Werkbank zeigt rechts ein Bild, was die gewählte Zeile ist, gezeichnet in der Optik der Bildansicht, darunter was es tut. Die Liste links zeigt nur noch Name und Preis.
+
+windows with pictures. A new file, preview.js, draws each model once, small, in the painted look of the picture view by day (a warm key light, a cold one behind) and keeps it. A window whose lines carry a picture grows a column on the right: the chosen line's picture and what it does, while the list keeps to name and price. In the building plan, at Brann's, at Hedda's and at the workbench. Found on the way: the alpha carries the material's number for the letter view and made wood see-through in a picture. Selftest: pics, 46 pictures, none empty, inside their window
+
 ## v1.48 · 2026-11-28
 
 **Für Spieler:** Im Krähenhain halten Morwen und Hanno Stunden: Die Hexe schläft den Vormittag in ihrer Hütte, der Jäger geht früh hinaus und abends in seine Hütte. Wer daheim ist, dem klopfst du an. Sev hält nachts am Feuer bei den Gräbern Wache, Hamund am Leuchtfeuer, Schwester Odila betet Tag und Nacht in der Abtei: Sie sind immer zu finden.
