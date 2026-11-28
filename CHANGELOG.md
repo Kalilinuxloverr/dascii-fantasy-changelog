@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.54 · 2026-11-28
+
+**Für Spieler:** Mit Freunden: Eine Lobby zeigt den Modus ihres Gastgebers. Du gehst nur in Welten, die so hart sind wie deine oder härter. Ein in Ultra-Hardcore gefallener Ritter bleibt auf allen deinen Geräten gefallen. Vier neue Auszeichnungen für das Ende in Light-Hardcore, Hardcore, Ultra-Hardcore und als Speedrun unter zwei Stunden. „Alles“ verlangt sie nicht.
+
+modes with friends and across devices. A lobby carries its host's mode (the server keeps it, the list shows it) and a knight only goes into a world as hard as their own or harder. Fallen in ultra hardcore on one device is fallen on all: the account's fallen save wins over a living one of the same knight. Four achievements for the end in light, hard and ultra hardcore and as a speedrun under two hours, which Everything does not ask for. Prices do not rise with the mode (silver and yield already fall). Stage 6 is done. Selftest: modes, mp-test
+
 ## v1.53 · 2026-11-28
 
 **Für Spieler:** Speedrun: Ein neuer Ritter kann auf Zeit spielen. Oben läuft die Uhr des Laufs, jede Hauptquest hält eine Zwischenzeit fest, am Ende der Geschichte bleibt die Uhr stehen. Bist du angemeldet, kommt deine Zeit auf die weltweite Bestenliste. Im Startbildschirm unter B stehen die zwanzig Schnellsten und dein Platz.
