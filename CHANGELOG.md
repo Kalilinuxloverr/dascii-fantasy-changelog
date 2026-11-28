@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.52 · 2026-11-28
+
+**Für Spieler:** Die Einstellungen sind in Abschnitte geordnet: Spiel, Bild, Ton und Mehr. Die Marke springt über die Überschriften, die Ziffern zählen nur die Einträge.
+
+the settings in sections. Windows know headings as a kind of line of their own (not a choice: the mark jumps over them, the numbers count only the entries), and the settings are ordered under game, picture, sound and more. Selftest: menus begins on the first real choice
+
 ## v1.51 · 2026-11-28
 
 **Für Spieler:** Im Bündel steht links ein Bild der gewählten Sache: Klinge, Werkzeug, Trank, Holz, Stein, Erz, Kristall, Kraut und mehr. Auch Wenzels Waren haben Bilder.
