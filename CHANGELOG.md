@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.51 · 2026-11-28
+
+**Für Spieler:** Im Bündel steht links ein Bild der gewählten Sache: Klinge, Werkzeug, Trank, Holz, Stein, Erz, Kristall, Kraut und mehr. Auch Wenzels Waren haben Bilder.
+
+pictures in the bundle. Where the knight of letters stands, the chosen thing's picture when it has one: blades, tools, potion, wood, stone, ore, crystal, herb, mushroom, rose, seeds, roots, the stew, the rod, the can. Wenzel's wares have pictures too.
+
 ## v1.50 · 2026-11-28
 
 **Für Spieler:** Das Buch hat ein Blatt „Rüstung“: deine Klingen, Schild, Rüstung und Werkzeug, jeweils mit Bild. Eine Klinge nimmst du dort direkt in die Hand. Ein neuer Ritter wählt sein Aussehen (Gewand, Statur, Haar, Haut) mit Bild, bevor es losgeht. Auch das Fenster „Aussehen“ in den Einstellungen zeigt ein Bild. Im Startbildschirm wanderst du mit den Pfeiltasten und wählst mit Enter. Unter N liest du jederzeit, was neu ist.
