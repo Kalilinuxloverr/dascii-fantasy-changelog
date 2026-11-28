@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.63 · 2026-11-28
+
+**Für Spieler:** Blutmond: In jeder dritten Nacht färbt sich der Himmel von zehn bis zwei Uhr blutrot, und der Mond zeigt sein rotes Gesicht. Die Wesen der Nacht schlagen härter zu, dafür lassen sie doppelt so viel Silber fallen. Zehn davon zu erschlagen, bringt eine Auszeichnung. Im Fotomodus sind deine Hände nicht mehr im Bild.
+
+the blood moon. Every third night from ten to two (game time), from the first flame until the moon has sunk, outdoors: the sky runs blood red, the moon shows its red face, the light reddens; foes strike a quarter harder and leave double silver; a message as it comes and goes; an achievement for ten slain under it (not needed for Everything). The hands are hidden in the photo mode. Selftest: bloodmoon, photo
+
 ## v1.62 · 2026-11-28
 
 **Für Spieler:** Fotomodus: P (am Handy im Menü „Foto“) hält die Welt an, blendet alles aus und legt schwarze Balken mit dem Namen des Ortes darüber. Mit den Pfeiltasten richtest du den Blick aus, Enter speichert das Bild, P beendet den Modus.
