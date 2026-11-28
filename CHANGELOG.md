@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.59 · 2026-11-28
+
+**Für Spieler:** Lobbys und Freunde stehen als Tabellen da: Name, Gastgeber, Modus, Spieler und die Auszeichnung in eigenen Spalten, darüber Offen, Zuletzt, Markiert, Anfragen und Freunde.
+
+lobbies and friends as tables. Rows in fixed columns (name, host, mode, players, the worn achievement; cut short with an ellipsis, narrower on a phone), the groups as headings instead of choices. Stage 3 is done. Selftest: menus (columns line up, groups are headings)
+
 ## v1.58 · 2026-11-28
 
 **Für Spieler:** Bei Brann, Hedda und Wenzel steht ein Preis, den du nicht bezahlen kannst, in Rot, und unten im Fenster, was du im Beutel hast.
