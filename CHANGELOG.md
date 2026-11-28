@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.41 · 2026-11-28
+
+**Für Spieler:** Schlägst du nach einem Baum oder Fels und ist nichts Feindliches in Reichweite, nimmt der Ritter Beil oder Hacke in die Hand statt der Klinge, in allen Ansichten. Steinbeil, Eisenaxt und die drei Hacken sehen verschieden aus.
+
+the tool in the hand. A blow at a tree or a rock with nothing hostile in reach takes up the axe or the pick instead of the blade (toolUp), in first person and from above, and the blade comes back 1.6 seconds after the last such blow. The axe head is a curved blade drawn as a shape, the pick has a point and a back end; stone is lashed on with leather, iron is polished, crystal glows. Selftest: tools also swings at a tree in two views, at a rock, and with a wolf beside you
+
 ## v1.40 · 2026-11-28
 
 **Für Spieler:** Angeln. An acht Gewässern steht ein Hocker am Ufer. Die Angel baust du an der Werkbank (4 Holz, 1 Mondkraut). Halten holt zum Wurf aus, Loslassen wirft. Zuckt der Schwimmer nur, wartest du. Taucht er unter, schlägst du an. Beim Einholen achtest du auf die Spannung: zu straff reißt die Schnur, zu locker schüttelt er sich ab, große Fische ziehen in Stößen. Sechzehn Fischarten, dazu alte Stiefel und Flaschen. Jedes Gewässer ist nach ein paar Fängen leer und füllt sich über einen Tag wieder. Das Fangbuch liegt im Buch. Hamund verrät dir den Drehspieß. Bratfisch macht satt und heilt. Das Schild sitzt in der Ego-Sicht wieder an seinem Platz.
