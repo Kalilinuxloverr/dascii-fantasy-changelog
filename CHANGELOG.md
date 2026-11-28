@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.26 · 2026-11-28
+
+**Für Spieler:** Flaches und tiefes Wasser erkennt man auf einen Blick: Im flachen schimmert türkis der Kiesgrund durch, das tiefe ist dunkel und undurchsichtig, dazwischen geht es stufenlos über. In der Zeichen-Ansicht liegen Kiesel im flachen Wasser, das tiefe bleibt dunkelblau. Auch die Karte unterscheidet beides.
+
+shallow and deep water can be told apart at a glance. In the picture the shallows are teal over a soft bed of pebbles with the light of the ripples on it, the deep is dark and shows nothing, and how deep it is comes from what lies round about, so one runs into the other without a step and without a pale seam. In the letter views the hue tells them apart: pebbles lie in the shallows, the deep stays dark blue with fewer ripples. The map tells them apart too. Selftest: water, measured on the screen in both views
+
 ## v1.25 · 2026-11-28
 
 **Für Spieler:** Fest ist nur noch, was wirklich im Weg steht: Bäume blocken mit dem Stamm, nicht mehr mit der ganzen Krone. Im Krähenhain sind damit rund 94 % des Lands begehbar, vorher waren es an manchen Stellen nur 64 %. Büsche sind keine Wand mehr, man streift hindurch und wird etwas langsamer. Umgestürzte Stämme liegen seltener im Weg. Unter niedrigen Dächern, Vordächern und Erkern kann man nicht mehr stehen, der Ritter steckt also nicht mehr im Dach. Fichten haben jetzt einen kahlen Stamm bis über Kopfhöhe.
