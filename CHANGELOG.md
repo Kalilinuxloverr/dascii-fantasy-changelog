@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.40 · 2026-11-28
+
+**Für Spieler:** Angeln. An acht Gewässern steht ein Hocker am Ufer. Die Angel baust du an der Werkbank (4 Holz, 1 Mondkraut). Halten holt zum Wurf aus, Loslassen wirft. Zuckt der Schwimmer nur, wartest du. Taucht er unter, schlägst du an. Beim Einholen achtest du auf die Spannung: zu straff reißt die Schnur, zu locker schüttelt er sich ab, große Fische ziehen in Stößen. Sechzehn Fischarten, dazu alte Stiefel und Flaschen. Jedes Gewässer ist nach ein paar Fängen leer und füllt sich über einen Tag wieder. Das Fangbuch liegt im Buch. Hamund verrät dir den Drehspieß. Bratfisch macht satt und heilt. Das Schild sitzt in der Ego-Sicht wieder an seinem Platz.
+
+fishing. A stool on the shore at eight waters, found by a script that looks in every place for ground you can walk to with open water before it. The rod comes from the workbench. Sitting down opens your eyes in the view you use: the rod in the right hand, the lantern in the left, the float on the water and the line from the rod's tip. Hold to draw back, let go to cast (never over the far shore); the float twitches for nothing now and then, and whoever strikes then scares the fish; 0.6 seconds to strike a bite; reeling in by tension, the line snaps when too tight, the fish shakes free when too slack, big ones pull in bursts. Sixteen kinds in seven waters, boots and bottles, every water empty after a few and full again in a day, a catch book in the book. The roasting spit (Hamund's recipe, or one in a bottle) roasts three fish in twenty seconds and turns them to coal after thirty-five; roast fish fills and heals. The numbers were tried in a model first: thirty seconds a fish for a steady hand. Also: since v1.04 a comment in the middle of a line had swallowed where the shield sits in first person; check.js now looks for such lines itself. Selftest: fish
+
 ## v1.39 · 2026-11-28
 
 **Für Spieler:** Ein neuer Ritter wählt, wie hart sein Leben ist: Normal, Light-Hardcore, Hardcore oder Ultra-Hardcore. Das bleibt für immer so. Gegner sind in den harten Modi zäher und schlagen härter, es streunen mehr, die Laterne reicht weniger weit, Silber und Ertrag fallen knapper aus. Fällst du: bei Light liegt alles Getragene als Bündel an der Stelle (einmal abholbar), bei Hardcore ist es fort, bei Ultra ist der Ritter fort und sein Platz wird zur Gedenktafel.
