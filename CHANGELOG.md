@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.31 · 2026-11-28
+
+**Für Spieler:** Tannen sind Fichten mit hängenden, ausgefransten Zweigstufen statt gestapelter Kegel. Laub hat einen unregelmäßigen Rand. Fels hat helle und dunkle Massen statt Kritzel-Rissen. Rüstung an den Armen ist grauer Stahl. Tiere haben ein glattes Fell.
+
+trees, rock, steel, coats. A spruce is nine tiers of hanging boughs, each ragged at its rim, and a leader (six plain cones stood there like a toy); a mass of leaves is a ball with its skin pushed in and out. Rock has light and dark masses and its beds, the cracks fainter (it was one pale tone with lines drawn on it). Polished steel is grey with a light in it, not white. Animals wear a short sleek coat like the horse's, the deer is less orange
+
 ## v1.30 · 2026-11-28
 
 **Für Spieler:** Der Morgen in der Bildansicht: Die Sonne scheint von dort, wo sie steht, tief und warm, mit langen Schatten. Die Farben sind ruhiger, das Gras glüht im Gegenlicht. Hinter dem Dunst liegt Landschaft: Der Felsenring um den Krähenhain ist als Fels zu sehen, dahinter Wald, Hügel und ein Gebirge mit Schnee. Ferne Bäume blenden weich ein. Wasser spiegelt den Himmel, Ufer und Wegränder laufen rund statt in Stufen. Das Geweih sitzt am Kopf, das Pferd hat keine Kante mehr, Handschuhe und Klinge sind blanker Stahl. Neu: Dieser Bildschirm. Er zeigt, was seit deiner letzten Version dazukam.
