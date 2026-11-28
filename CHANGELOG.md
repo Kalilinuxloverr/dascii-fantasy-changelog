@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.39 · 2026-11-28
+
+**Für Spieler:** Ein neuer Ritter wählt, wie hart sein Leben ist: Normal, Light-Hardcore, Hardcore oder Ultra-Hardcore. Das bleibt für immer so. Gegner sind in den harten Modi zäher und schlagen härter, es streunen mehr, die Laterne reicht weniger weit, Silber und Ertrag fallen knapper aus. Fällst du: bei Light liegt alles Getragene als Bündel an der Stelle (einmal abholbar), bei Hardcore ist es fort, bei Ultra ist der Ritter fort und sein Platz wird zur Gedenktafel.
+
+game modes. A new knight chooses how hard a life, on a screen of its own, and it is fixed from then on: normal, light hardcore, hardcore, ultra hardcore; the hard ones ask whether you dare. Foes take 1.25, 1.5 or 1.7 times the blows and deal 1.25, 1.4 or 1.5 times the harm, as many roam as on 'hard' and one or two more, the lantern reaches 90, 75 or 65 per cent, silver and yield come to 85, 70 or 60. A hard game is never played on 'easy'. A fall: in light all that was carried and worn lies in a bundle where you fell, to be fetched once; in hardcore it is gone; in ultra the knight is gone and the slot shows a memorial with level, time, place, share of the story and what slew them. Tools and what the story gave stay in every mode. Selftest: modes
+
 ## v1.38 · 2026-11-28
 
 **Für Spieler:** Neues Bauteil: der Kleiderständer. Er trägt die Rüstung, die du gerade nicht trägst. Du tauschst sie dort oder legst sie ganz ab. Nach dem Ende der Geschichte verkauft Brann eine Gießkanne. Ein gegossenes Beet ist in der halben Zeit reif und gibt eins mehr.
