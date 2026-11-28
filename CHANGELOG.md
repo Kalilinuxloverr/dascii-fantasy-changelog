@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.47 · 2026-11-28
+
+**Für Spieler:** Drei Häuser in Aschenfurt kannst du betreten: Ilsas Haus mit Herd und Bett, Branns Schmiede mit Esse, Amboss und Speerwand, Heddas Laden mit Regalen und Theke. Sie sind aus Räumen gebaut wie dein eigenes, die Tür geht auf, wenn du kommst. Brann schmiedet drinnen, Hedda handelt in ihrem Laden, und nachts findest du die drei in ihren Häusern statt hinter verschlossener Tür. In Räumen wächst kein Gras mehr durch die Dielen.
+
+three houses in Ashford to go into. Where Ilsa's, Brann's and Hedda's houses stood, two rooms each from the room system with one door and an open way between them, and furnished: Ilsa's stove, table, rug, shelf, bed and chest; Brann's forge, anvil, spear rack, barrel, bed and table, and he works at the anvil inside; Hedda's shelves, counter, barrel, bed and chest, and she trades in her shop. At night the three are found inside instead of behind a door. Being inside counts in any place with rooms (no rain, the house's music, the roof over your eyes). No grass through the floorboards, the forge's light softened. Found on the way: furniture blocked doors and beds, the way skipped every other step and so cut corners, villagers stuck to each other at the fire. Selftest: npcs walks into all three
+
 ## v1.46 · 2026-11-28
 
 **Für Spieler:** Aschenfurt hält die Stunden: Die Leute gehen morgens aus ihrer Tür zur Arbeit, abends ans Feuer und nachts ins Haus. Sie gehen um die Häuser herum, nicht hindurch. Brann hämmert am Amboss, mit Funken und Klang, Jost hackt sein Feld, Fenn spielt am Feuer, Torvin hält nachts mit seiner Runde Wache und schläft am Tag. Wer zu Hause ist, dem klopfst du an die Tür. Nachts dauert es länger, und man ist verschlafen. Reden und Handeln gehen an der Tür. Bei Jost und Mila öffnet beim nächsten Klopfen der andere. Aus den Schornsteinen der bewohnten Häuser steigt Rauch. Zeichen und Irrlicht zeigen auf die Tür.
