@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.27 · 2026-11-28
+
+**Für Spieler:** In der Kutsche sieht man den Ritter am Fenster jetzt in jeder Rüstung: Eine Lampe hängt drinnen an der Stirnwand, das Innere ist roter Samt, und die Fenster haben ein Bleikreuz. Grimm trägt auf dem Bock kurze Kutscherkragen statt des langen Umhangs, der im Fahrtwind durchs Dach wehte. Bei der Fahrt wachsen Wald und Boden um die Kamera herum mit, der Wald an der Straße steht tiefer, und das Ende der Welt verschwindet im Dunst.
+
+in the coach the one who rides is seen at the window in every armour. The lamp hung above the roof (it was placed without the box's own offset); now it hangs inside at the front wall and lights the faces, the lining is red velvet in its light instead of a glowing panel, coaches at rest have a light inside, and each window has a thin cross of lead set aside from the face. Grimm wears a coachman's short capes on the box; the long cloak blew back through the roof. On the ride wood and ground are made round the camera, not round the knight, the wood along the road stands three times as deep and the haze is a little thicker, so the end of the world is never seen. Selftest: coach, measured on the rider's own pixels
+
 ## v1.26 · 2026-11-28
 
 **Für Spieler:** Flaches und tiefes Wasser erkennt man auf einen Blick: Im flachen schimmert türkis der Kiesgrund durch, das tiefe ist dunkel und undurchsichtig, dazwischen geht es stufenlos über. In der Zeichen-Ansicht liegen Kiesel im flachen Wasser, das tiefe bleibt dunkelblau. Auch die Karte unterscheidet beides.
