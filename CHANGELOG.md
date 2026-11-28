@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.69 · 2026-11-28
+
+**Für Spieler:** In Aschenfurt sind die Fenster eines Hauses warm, solange jemand daheim ist, und dunkel, solange alle unterwegs sind. Wer abends heimkommt, macht Licht.
+
+warm windows. Every house, hut and windowed room wall has its own window material (ownWin); in Ashford a home's windows are warm while one of its people is inside and dark while all are out, set as they come and go and when you enter (homeLights). Stage 5 is done. Selftest: npcs
+
 ## v1.68 · 2026-11-28
 
 **Für Spieler:** Die Felswände und Mauern um die Orte tragen ihren Stein jetzt in richtigen Lagen mit Fugen und Moos, statt in senkrechten Streifen (am deutlichsten am Rabenpass).
