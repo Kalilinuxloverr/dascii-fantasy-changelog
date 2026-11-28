@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.28 · 2026-11-28
+
+**Für Spieler:** Die Bildansicht ist schärfer und hat glatte Kanten. Neu gibt es die Grafikstufe „ultra“: jeder Pixel eines Retina-Bildschirms. Wenn es ruckelt, wird zuerst nur die Bildansicht etwas kleiner gerechnet. Die Einstellungen zeigen dann, mit wie viel Prozent sie gerade läuft.
+
+the picture view is drawn sharp, by the graphics level: four levels now (low as before, medium at the screen's own size, high at one and a half times, ultra at every pixel of a Retina screen), high and ultra with smooth edges and textures that stay sharp at a slant, and the sharpening scaled to the size it is drawn at. When frames come slow the picture view is drawn smaller first (down to 60 %), and only then does the level go down; the settings show at what size it runs. The workshop has a measuring run. Selftest: gfx; coach now looks at the darkest cloth and at the light on the rider
+
 ## v1.27 · 2026-11-28
 
 **Für Spieler:** In der Kutsche sieht man den Ritter am Fenster jetzt in jeder Rüstung: Eine Lampe hängt drinnen an der Stirnwand, das Innere ist roter Samt, und die Fenster haben ein Bleikreuz. Grimm trägt auf dem Bock kurze Kutscherkragen statt des langen Umhangs, der im Fahrtwind durchs Dach wehte. Bei der Fahrt wachsen Wald und Boden um die Kamera herum mit, der Wald an der Straße steht tiefer, und das Ende der Welt verschwindet im Dunst.
