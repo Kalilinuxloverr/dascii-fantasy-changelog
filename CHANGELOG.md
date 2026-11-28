@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.36 · 2026-11-28
+
+**Für Spieler:** Nach dem Ende der Geschichte gibt es Tag und Nacht nach der Uhr: Sonne von sechs bis acht Uhr abends, danach eine Sternennacht ohne Mond. Gegner streunen dann nur noch zwischen zehn Uhr abends und fünf Uhr früh. Am Tag ist es friedlich.
+
+day and night after the end of the story. The light of a place is laid by a function of its own (applySky), when you enter and again when the sun rises or sets: after the end the sun is up from six until eight in the evening, the rest is a night of stars without a moon. Foes roam only from ten at night to five. The false morning stays a pale day all through, the long night before it stays night. On a narrow screen the hour stands in the head of your own box, because the map reaches the middle. Selftest: clock also watches noon, eleven at night and six in the morning after the end
+
 ## v1.35 · 2026-11-28
 
 **Für Spieler:** Es gibt eine Uhr. Ein Tag dauert 24 Minuten. Mutter Ilsa gibt dir beim ersten Gespräch ihre Taschenuhr, ab dann steht die Zeit oben in der Mitte. Wer schon weiter ist, hat die Uhr bereits. Schlafen springt auf sechs Uhr am nächsten Morgen.
