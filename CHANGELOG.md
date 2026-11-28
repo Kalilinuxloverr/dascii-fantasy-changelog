@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.38 · 2026-11-28
+
+**Für Spieler:** Neues Bauteil: der Kleiderständer. Er trägt die Rüstung, die du gerade nicht trägst. Du tauschst sie dort oder legst sie ganz ab. Nach dem Ende der Geschichte verkauft Brann eine Gießkanne. Ein gegossenes Beet ist in der halben Zeit reif und gibt eins mehr.
+
+the armour stand and the watering can. The stand is a piece of the basic kit: it wears the mail or the order's plate you are not wearing, you swap there or hang yours up and go in rags, and its model shows what hangs on it. After the end of the story Brann sells a watering can: a watered bed is ripe in half the time and gives four instead of three. Selftest: tools also watches both
+
 ## v1.37 · 2026-11-28
 
 **Für Spieler:** Werkzeuge in Stufen, ohne Abnutzung: Steinbeil und Eisenaxt für Bäume, Stein-, Eisen- und Kristallhacke für Fels, Erz und Kristall. Bessere Werkzeuge brauchen weniger Schläge. Brann schmiedet die eisernen, die Werkbank baut die steinernen. Bäume und Felsen gibt es in drei echten Größen. Ein großer Baum gibt 8 Holz, ein kleiner 2. Der Stumpf ist so dick wie der Baum, der dort stand. Lose Steine am Boden hebst du mit der Hand auf.
