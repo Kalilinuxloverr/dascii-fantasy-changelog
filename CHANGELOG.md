@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.50 · 2026-11-28
+
+**Für Spieler:** Das Buch hat ein Blatt „Rüstung“: deine Klingen, Schild, Rüstung und Werkzeug, jeweils mit Bild. Eine Klinge nimmst du dort direkt in die Hand. Ein neuer Ritter wählt sein Aussehen (Gewand, Statur, Haar, Haut) mit Bild, bevor es losgeht. Auch das Fenster „Aussehen“ in den Einstellungen zeigt ein Bild. Im Startbildschirm wanderst du mit den Pfeiltasten und wählst mit Enter. Unter N liest du jederzeit, was neu ist.
+
+the book's gear leaf, a new knight's look, and the title by arrow keys. The book has a leaf Gear: blades (choosing one takes it up), shield, armour, axe, pick and rod, each with its picture and worth. A new knight chooses garb, build, hair and skin with a picture of how they will look, above the choice of mode; the Look window in the settings shows the picture too. On the title the arrows walk over all that can be chosen and Enter takes it, and N shows everything that is new from the first version on. Selftest: menus reads the leaves from the book
+
 ## v1.49 · 2026-11-28
 
 **Für Spieler:** Fenster mit Bildern: Im Bauplan, bei Brann, bei Hedda und an der Werkbank zeigt rechts ein Bild, was die gewählte Zeile ist, gezeichnet in der Optik der Bildansicht, darunter was es tut. Die Liste links zeigt nur noch Name und Preis.
