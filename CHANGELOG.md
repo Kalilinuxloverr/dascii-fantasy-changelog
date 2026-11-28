@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.65 · 2026-11-28
+
+**Für Spieler:** Abendbesuch: Hat dein Haus einen Tisch und einen Kamin, kommt an manchen Abenden zwischen sechs und zehn jemand aus Aschenfurt vorbei, Ilsa, Brann, Hedda, Jost, Mila, Fenn oder Torvin, steht bei dir am Tisch, redet ein bisschen und bringt etwas mit. Mila hängt dir ein Bild an die Wand.
+
+evening visits. A house with a table and a hearth: on about every other evening from six to ten someone from Ashford comes by in turn (Ilsa, Brann, Hedda, Jost, Mila, Fenn, Torvin), stands by your table as a figure of their own with the villager's name, colour, voice and look (lookAs), says something of their own and brings something once (a stew, ore, a potion, seeds, Mila's picture of the order on your wall, Fenn's song heals, Torvin's ten silver), and goes home at ten. The last of the five things. Selftest: visit
+
 ## v1.64 · 2026-11-28
 
 **Für Spieler:** Briefkasten (im Bauplan unter Hof): Jeden Morgen schreibt dir jemand aus dem Dorf, Grimm, Ilsa, Brann, Morwen, Mila und andere, über das, was du getan hast, manchmal mit einem kleinen Geschenk. Steht das rote Fähnchen, ist Post da.
