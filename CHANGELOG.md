@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.68 · 2026-11-28
+
+**Für Spieler:** Die Felswände und Mauern um die Orte tragen ihren Stein jetzt in richtigen Lagen mit Fugen und Moos, statt in senkrechten Streifen (am deutlichsten am Rabenpass).
+
+walls without stripes. The walls round a place are unit blocks stretched per row, and their texture lay in the block's own space, so a wall twelve high wore its stone stretched twelvefold in vertical stripes (the cliffs at the pass). Walls and their caps now lay their grain by where they stand (material option world, WPW_GLSL); nothing else changes.
+
 ## v1.67 · 2026-11-28
 
 **Für Spieler:** Die Hilfe (H) nennt die Fototaste P, und die Infoseiten des Spiels erzählen vom Angeln, vom Dorfleben, den Spielmodi, dem Speedrun und dem Fotomodus.
