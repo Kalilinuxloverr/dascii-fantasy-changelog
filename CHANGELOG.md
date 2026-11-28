@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.32 · 2026-11-28
+
+**Für Spieler:** Die Bildansicht hat ihren Dark-Fantasy-Ton zurück, auch am Morgen: violette Schatten, eine goldene Sonne, ein Himmel in Violett mit glühenden Wolken, sattere Farben und eine schärfere Zeichnung. In der Ferne steht jetzt Wald: Jeder Baum des Landes ist bis weit hinaus zu sehen, nichts taucht mehr auf. In der Kutsche flimmert das rote Futter nicht mehr. Holz hat keine Zebrastreifen und keine Astringe auf jedem Brett.
+
+the dark-fantasy tone back, and a wood far off. The morning of the picture view keeps the look of the night: the shade is violet, the sun gold, the sky violet-blue with clouds of rose and gold, the haze lilac, the colours full again; the drawing is crisper by day and by night. Every spruce, oak and birch of a land stands as a plain shape in its own place from where the made ones end out to 420, and where a real tree thins out its shape thins in by the same grid: nothing appears. The coach's red lining stood in the very planes of the boards and the rail and flickered through them; it sits a hand's breadth inside now. Boards carry a fine grain and broad streaks, one knot to four boards without rings, and their relief only hints (it stood out in zebra stripes). Found on the way: a comment in the middle of a line had swallowed the command that hands the haze's colour to the sky, a white band lay on every horizon. Selftest: look also watches that, and the far wood
+
 ## v1.31 · 2026-11-28
 
 **Für Spieler:** Tannen sind Fichten mit hängenden, ausgefransten Zweigstufen statt gestapelter Kegel. Laub hat einen unregelmäßigen Rand. Fels hat helle und dunkle Massen statt Kritzel-Rissen. Rüstung an den Armen ist grauer Stahl. Tiere haben ein glattes Fell.
