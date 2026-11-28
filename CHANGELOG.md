@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.45 · 2026-11-28
+
+**Für Spieler:** Zehn Leute kennen einen Bauplan und geben ihn dir einmal, im Gespräch: Ilsa den Herd, Brann den Schmelzofen, die Wäscherin den Brunnen, Hamund den Steg, Hanno den Hochstand, Jost die Vogelscheuche, Hedda den Marktstand, Torvin das Banner, Sev die Laterne und Schwester Odila die Statue. Manche wollen Silber dafür. Die Hauptquests öffnen ihre Bauteile weiter wie bisher. Der Bauplan nennt bei Gesperrtem, wer es dir früher zeigen kann.
+
+building plans from people. Ten of them know one and offer it once, as the last choice in a talk, some for silver: Ilsa the stove, Brann the furnace, the washerwoman the well, Hamund the jetty, Hanno the hunting stand, Jost the scarecrow, Hedda the stall, Torvin the banner, Sev the lantern, Sister Odila the statue. The main quests still open their pieces as before, so no save loses anything; for a closed piece the plan names who can show it sooner. Measured: without the hut, fifty rooms fit side by side on the house plot. Stage 4 is done. Selftest: house also asks for plans
+
 ## v1.44 · 2026-11-28
 
 **Für Spieler:** Ein neuer Ritter beginnt am Lager: Feuer, Schlafrolle, eine Werkbank auf einem Stumpf und vier Pflöcke, wo ein Haus stehen könnte. Äste und lose Steine hebst du auf, an der Werkbank baust du ein Steinbeil. Der erste Raum kostet 16 Holz und 6 Stein, das erste Bett 6 Holz. Steht beides, fährt Grimms Kutsche die Straße herauf: Er hat vom Berg aus ein neues Dach gesehen und will wissen, was du hier willst. Danach beginnt die Geschichte. Deine alte Hütte zieht in Räume um, an ihrer Stelle, mit allem, was darin stand, auch dem Inhalt der Truhe. Kamin und Werkbank kannst du jetzt auch im Hof bauen. Beim Sammeln steht da, wie viele Schläge dein Werkzeug wirklich braucht.
