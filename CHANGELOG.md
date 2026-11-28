@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.60 · 2026-11-28
+
+**Für Spieler:** Das Gras in der Ego-Sicht steht dichter, jeder Halm ist gebogen und läuft in eine Spitze aus, statt wie ein Splitter auszusehen. Die leuchtenden Pilze haben runde Hüte.
+
+grass that bends. Each tuft has nine blades instead of seven, each a bent strip from its foot through a narrower middle to a tip curling outward (straight triangles looked like splinters close to the eye); measured at Glockenhall, ultra, 2560x1440: 4.3 ms a frame with and without the grass. The glowing mushrooms have round caps.
+
 ## v1.59 · 2026-11-28
 
 **Für Spieler:** Lobbys und Freunde stehen als Tabellen da: Name, Gastgeber, Modus, Spieler und die Auszeichnung in eigenen Spalten, darüber Offen, Zuletzt, Markiert, Anfragen und Freunde.
