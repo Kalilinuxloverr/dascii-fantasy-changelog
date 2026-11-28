@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.46 · 2026-11-28
+
+**Für Spieler:** Aschenfurt hält die Stunden: Die Leute gehen morgens aus ihrer Tür zur Arbeit, abends ans Feuer und nachts ins Haus. Sie gehen um die Häuser herum, nicht hindurch. Brann hämmert am Amboss, mit Funken und Klang, Jost hackt sein Feld, Fenn spielt am Feuer, Torvin hält nachts mit seiner Runde Wache und schläft am Tag. Wer zu Hause ist, dem klopfst du an die Tür. Nachts dauert es länger, und man ist verschlafen. Reden und Handeln gehen an der Tür. Bei Jost und Mila öffnet beim nächsten Klopfen der andere. Aus den Schornsteinen der bewohnten Häuser steigt Rauch. Zeichen und Irrlicht zeigen auf die Tür.
+
+Ashford keeps the hours. A new file, village.js: each of seven people has a house and a day by the clock (door, work, the fire in the evening, home at night), and walks there round the houses by a small search on a grid of free ground. Brann hammers at the anvil with sparks and its ring, Jost hoes, Fenn plays at the fire, Mila runs about, Torvin walks the night watch and sleeps by day. At home they are not seen and not in your way: at their door it says knock, they open after a moment (slower and sleepy at night) and talk and trade there; in a house of two the next knock brings the other. Smoke rises from the chimneys where someone is home (houseModel notes where its chimney is), and the marker and the wisp point at the door. Selftest: npcs, every hour of the day, every person
+
 ## v1.45 · 2026-11-28
 
 **Für Spieler:** Zehn Leute kennen einen Bauplan und geben ihn dir einmal, im Gespräch: Ilsa den Herd, Brann den Schmelzofen, die Wäscherin den Brunnen, Hamund den Steg, Hanno den Hochstand, Jost die Vogelscheuche, Hedda den Marktstand, Torvin das Banner, Sev die Laterne und Schwester Odila die Statue. Manche wollen Silber dafür. Die Hauptquests öffnen ihre Bauteile weiter wie bisher. Der Bauplan nennt bei Gesperrtem, wer es dir früher zeigen kann.
