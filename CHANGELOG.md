@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.43 · 2026-11-28
+
+**Für Spieler:** Deine Räume werden ein Haus: Wo kein Raum anschließt, steht eine Wand statt einer Lücke, und nach draußen führt eine Bohlentür, die aufschwingt, wenn du kommst. Drinnen regnet es nicht mehr, die Hausmusik spielt, und mit eigenen Augen bleibt das Dach über dir, mit einer Bretterdecke und Balken. Truhen nehmen Vorrat auf, im Hof und in der Hütte. „Alles hineinlegen“ lässt Tränke und Proviant bei dir. Was in der Truhe liegt, ist auch in den harten Modi sicher, wenn du fällst.
+
+rooms become a house, and chests keep things. A side of a room with no room beside it is a wall, not a gap; a room with no room in front has a plank door with iron bands that swings open as you come near and closes behind you (its leaf is kept apart when the model is merged). Under your own roof it does not rain and the house's music plays; with your own eyes the roof stays over you, with a ceiling of boards and beams under it. Chests in the yard and in the hut take your stores, 'all in' leaves potions and food on you, and what lies in them is safe from a fall in every mode. Selftest: house
+
 ## v1.42 · 2026-11-28
 
 **Für Spieler:** Nach dem Ende der Geschichte zieht die Sonne einen Bogen über den Himmel: Sie geht im Osten auf, steht mittags hoch und sinkt im Westen. Morgens und abends dämmert es über zwei Stunden. Der Horizont glüht rot, die Wolken brennen orange, die Sterne ziehen langsam auf oder verblassen, das Licht wird warm und schwach.
