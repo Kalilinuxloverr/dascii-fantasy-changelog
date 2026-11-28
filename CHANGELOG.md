@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.58 · 2026-11-28
+
+**Für Spieler:** Bei Brann, Hedda und Wenzel steht ein Preis, den du nicht bezahlen kannst, in Rot, und unten im Fenster, was du im Beutel hast.
+
+the shops. Every ware at Brann's, Hedda's and Wenzel's carries its price (buy); a price you cannot pay is drawn red, and the foot of the window shows what you carry (purse). Selftest: menus (a sword at 60 red with 45 silver, an axe at 40 not, the purse at the foot)
+
 ## v1.57 · 2026-11-28
 
 **Für Spieler:** Der Bauplan ist ein Katalog: Haus, Werkstätten, Garten, Hof, am Wasser, Schmuck. Neben jedem Teil sein Bild und wofür es gut ist, was dir an Material fehlt, steht in Rot. Beim Hinstellen dreht R das Teil (am Handy der Trank-Knopf). Unten steht, warum es irgendwo nicht hinpasst. „Etwas verschieben“ hebt ein gebautes Teil auf und setzt es woanders ab, mit allem, was darin liegt.
