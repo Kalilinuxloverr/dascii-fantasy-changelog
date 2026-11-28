@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.61 · 2026-11-28
+
+**Für Spieler:** Klaus, das Gerippe mit der Laute am Pass, singt dir auf Wunsch eine Ballade über deine eigenen Taten: wie weit du gekommen bist, wie viele Wesen du erschlagen hast, wie oft du gefallen bist, dein Haus und deine Fische. Eine Münze nimmt er gern.
+
+the ballad of you. Klaus, the skeleton with the lute, sings on request a song of your own deeds in two breaths: seven verses chosen by how far the story has come, how many you have slain, how often you fell (S.falls, counted from now on), the rooms of your house and the fish you caught, then he takes a coin. The first of five things in the user's style (vault: Fünf Sachen). Selftest: ballad
+
 ## v1.60 · 2026-11-28
 
 **Für Spieler:** Das Gras in der Ego-Sicht steht dichter, jeder Halm ist gebogen und läuft in eine Spitze aus, statt wie ein Splitter auszusehen. Die leuchtenden Pilze haben runde Hüte.
