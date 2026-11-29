@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.100 · 2026-11-29
+
+**Für Spieler:** Im Fotomodus geht das Auge mit Q (oder Bild ab) in Stufen hinunter bis knapp über die Halme und sieht dabei weiter, bis etwa hundert Grad: der Blick von unten wie in den Vorbild-Videos. R (oder Bild auf) hebt es wieder. Beim Verlassen ist alles wie vorher.
+
+a low eye for the photo mode (vault/Video-Inspo.md V5). The reference videos look up at their world from just over the ground, wide; the player's eye stays at its height, but in the photo mode Q (or Page Down) now takes it down in eight steps to 6 over the ground (just above the grass) and widens the view from 84 to 102 degrees, R (or Page Up) raises it again; leaving the photo mode puts both back (photoH, ui.js; fpPlace, fp.js). Selftest photo: q goes low and wide, r raises, nothing stays after (the photo mode draws every second frame, so it steps two).
+
 ## v1.99 · 2026-11-29
 
 **Für Spieler:** In der Bildansicht hängt die Laterne an einem Bügel unter deiner Faust und pendelt echt: Drehst du dich, bleibt sie zurück und schwingt nach, gehst du los oder bleibst stehen, schwingt sie mit, und nach zwei, drei Schwüngen hängt sie wieder still. Sie hängt jetzt frei neben deinem Arm statt dahinter. Der Schild liegt am Unterarm in seinen Riemen, und du siehst seine Rückseite mit Armriemen, Griff und Polster, wie man einen Schild eben sieht. Beim Blocken hebt er sich weich vor dich, aufrecht und mit dem Gesicht zum Gegner; vorher zeigte er dir sein Wappen. Die Angelrute ist aus heller Esche, etwas kräftiger und an den Ringen mit dunklem Garn umwickelt: Vorher verschwand sie vor dem Nachthimmel.
