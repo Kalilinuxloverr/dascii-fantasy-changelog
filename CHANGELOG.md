@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.82 · 2026-11-29
+
+**Für Spieler:** Von oben flackert es an der Haustür nicht mehr: Das Dunkel rund ums Haus und der steilere Blick kommen und gehen weich, und erst einen Schritt hinter der Schwelle. Die Kamera von oben steht näher: Auf großen Bildschirmen ist der Ritter jetzt etwa ein Drittel so hoch wie der Bildschirm, am Handy bleibt es wie bisher. Wie nah du es haben willst, merkt sich das Spiel.
+
+no flicker at the house door, a closer camera from above. Loading a knight, the brightness of the view from above stays even frame by frame (measured); the flicker came from the house: since v1.71 the dark round it and the steeper view switched with every little step at the door. Now inside and out have a margin at the walls (in a step inside, out a step outside: houseIn) and are eased over a third of a second (houseK) for the dark, the roof cut and the camera's pitch; the rooms are found with the same margin. The camera from above starts at a zoom fitted to the screen (zoomStart: the knight about a third of the shorter side; on a 1512 x 945 Mac letters 6 pixels wide instead of 3, a phone unchanged), and the zoom you set is kept in the settings. Selftest house: stepping to and fro in the doorway, walking out.
+
 ## v1.81 · 2026-11-29
 
 **Für Spieler:** Das Titelmenü passt auf jeden Bildschirm: Am Handy quer steht der neue Ritter neben der Liste, hochkant sind die Zeilen kürzer, und nichts läuft mehr über den Rand oder liegt unter dem Kaffeebecher. Vollbild im Titel zeigt am iPhone, wie es geht: über „Zum Home-Bildschirm“, denn Safari kann eine Seite dort nicht über den ganzen Bildschirm legen.
