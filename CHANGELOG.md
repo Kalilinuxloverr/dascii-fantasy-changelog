@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.81 · 2026-11-29
+
+**Für Spieler:** Das Titelmenü passt auf jeden Bildschirm: Am Handy quer steht der neue Ritter neben der Liste, hochkant sind die Zeilen kürzer, und nichts läuft mehr über den Rand oder liegt unter dem Kaffeebecher. Vollbild im Titel zeigt am iPhone, wie es geht: über „Zum Home-Bildschirm“, denn Safari kann eine Seite dort nicht über den ganzen Bildschirm legen.
+
+the title on any screen, full screen on the iPhone. fitTitle measures the title menu after every change (a MutationObserver) and on turning the phone, keeps it above the foot and makes its letters smaller until it fits; a page under the title loses logo and foot on a small screen. The new knight: on a phone held sideways the picture stands beside the list, held upright the four looks take two lines and what a mode means stands under its name. The spaced line under the logo breaks in two on a narrow screen, what is new wraps to the screen. Full screen on the iPhone: the button was there, but its explanation came as a toast, and toasts are hidden on the title, so nothing happened; now a page of the title explains Add to Home Screen. Full screen is only asked for where the page may have it (fullscreenEnabled).
+
 ## v1.80 · 2026-11-29
 
 **Für Spieler:** Die Bildansicht läuft leichter: Das Bild wird nur noch so groß nachbearbeitet, wie es gerechnet wird, und der Lichthof kommt aus einem kleinen Zwischenbild. Die Grafikkarte hat pro Bild etwa ein Drittel weniger zu tun. Es fallen kein Schnee und keine Asche mehr, in keiner Ansicht.
