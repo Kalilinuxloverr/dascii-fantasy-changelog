@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.86 · 2026-11-29
+
+**Für Spieler:** Der Startbildschirm ist aufgeräumt: Links steht eine ruhige Spalte mit Weiter, Einzelspieler und Mehrspieler, die Szene in der Mitte bleibt frei. Keine Tasten in Klammern mehr, nichts blinkt, alles ist zum Anklicken. Unter der gewählten Option zieht sich eine goldene Klinge heraus. Das App-Icon ist jetzt der rote Mond mit der Burg aus dem Titel. Auf dem iPhone das Symbol einmal vom Home-Bildschirm entfernen und neu hinzufügen, dann erscheint das neue.
+
+a clean title screen, the red moon as the app icon. The user, 29.11.: "der start screen sieht irgendwie komisch aus mit den ganzen menüs usw mach den clean halt den ganzen optionen zum anklicken" and "das kleine logo anpassen auf den roten kreis". The first screen (body.tmain): on a wide screen a quiet column on the left (the logo smaller, the line under it spaced by the page so the words keep their gaps, CONTINUE in gold with where the knight stands and how far, SINGLE PLAYER, MULTIPLAYER; small below: what's new, leaderboard, full screen, the other language), the scene free in the middle; under the chosen word a thin golden blade draws out (the arrows' mark and the pointer alike; no motion when reduced motion is asked). No keys in brackets any more and nothing blinking anywhere on the title (tkey hides the key, tpick drops the gap after it; the keys still work), the slots numbered softly; the pages under it keep their centred layout with a small logo. Held upright, everything below the scene without the moon and the line; a phone held sideways gets its own small step; the foot is one quiet line each side. The icons (180, 192, 512) are drawn from moonArt() with its gradient, the letters squeezed to the 0.6 width the art is made for; the favicon is the same moon as a vector with the castle in front of it; the links carry ?v=2.
+
 ## v1.85 · 2026-11-29
 
 **Für Spieler:** Feuer brennt jetzt wie Feuer: ein kleiner gelbweißer Kern unten, ein oranger Körper, rote Zungen, die zur Spitze hin dunkel werden. Vorher brannte das Lagerfeuer als weißer Kegel mit riesigem Schein. Fackeln haben einen Kopf aus pechgetränkten Lumpen unter einem Eisenband und eine schmale, hohe Flamme.
