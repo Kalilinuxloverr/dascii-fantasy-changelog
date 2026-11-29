@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.79 · 2026-11-29
+
+**Für Spieler:** Dein eigenes Haus trägt jetzt das Dach der Dorfhäuser: höher, mit Schindeln und einer Traufe, die ausschwingt. Räume in einer Reihe teilen sich weiter einen geraden First.
+
+your own house under the village's roof (Video-Inspo V3e). The room roof uses the swaying gable's curved slopes with a straight ridge and straight gables (sway's even flag), so rooms in a row still share one roof: shingled whatever its slope, 9.6 high instead of 7.5, the eaves kicking out. It is lifted by its eaves' dip so that its underside lies above the ceiling of boards (it showed through from inside).
+
 ## v1.78 · 2026-11-29
 
 **Für Spieler:** Der Nachthimmel dreht sich um den Mond: Die Wolken ziehen in einem großen Wirbel um ihn, wie in den Videos. Unter dem Blutmond bleibt das Land in kaltem Blau, während der Himmel blutrot wirbelt. Gesichter und Stoffe der Leute sind glatter, ohne Gittermuster und Orangenhaut.
