@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.89 · 2026-11-29
+
+**Für Spieler:** Schneller: Kleine Dinge und solche weit weg werfen keinen Schatten mehr, wo man ihn ohnehin nicht sähe. Im Dorf sind das halb so viele Schatten-Durchgänge und insgesamt ein Drittel weniger Zeichenaufrufe pro Bild. Die Schultern der Leute sind flacher und fallen weicher in die Arme.
+
+shadows only where they show. Measured in the village (picture view, graphics high, M4): 2,138 draws a frame, 1,275 of them in the shadow pass; 2,071 meshes cast, 1,202 of them more than 120 from the player, 586 smaller than radius 2 (a speck of a few texels in a 2048 map over 240 units, for a draw each). shadowLod() decides every tenth frame round the middle of the shadow: only what is radius 0.9 or more and nearer than 90 casts, whatever is bigger than radius 8 always (a house, a cliff); each mesh keeps in userData.cs0 that it was made to cast. After: 1,496 draws (-30 %), the shadow pass 636 (-50 %), 781 casters, 0.3 ms per run; the selftest's light and shade checks unchanged. People's shoulders flatter.
+
 ## v1.88 · 2026-11-29
 
 **Für Spieler:** Die Leute sehen nicht mehr aus wie Schaufensterpuppen: Die Schultern fallen rund in die Arme statt als Knauf daneben zu stehen, die Arme hängen am Körper, die Ärmel fallen gerade statt wie zwei Trompeten, und Stoff glänzt nicht mehr wie Plastik. Marktstände haben eine Stoffmarkise, die zwischen schiefen Stangen durchhängt und vorn in Zacken endet, mit einer Laterne darunter. Der Karren rollt auf großen Speichenrädern mit Eisenreif, die Zäune stehen schief mit spitzen Pfosten.
