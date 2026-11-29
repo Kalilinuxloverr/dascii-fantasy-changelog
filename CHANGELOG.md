@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.78 · 2026-11-29
+
+**Für Spieler:** Der Nachthimmel dreht sich um den Mond: Die Wolken ziehen in einem großen Wirbel um ihn, wie in den Videos. Unter dem Blutmond bleibt das Land in kaltem Blau, während der Himmel blutrot wirbelt. Gesichter und Stoffe der Leute sind glatter, ohne Gittermuster und Orangenhaut.
+
+the sky turns about the moon, the blood moon in blue and red, smoother people (Video-Inspo V4, V7, V3d). In the picture view the night's clouds circle the moon: the sky's coordinate is turned about the moon's point, most near it, slowly breathing. Under the blood moon the land keeps a cold blue light (ambient and moonlight were reddish) while the sky swirls blood red, as in the first of the videos. On people the relief of skin and cloth is at 40 percent: a face was orange peel and a tunic a wire mesh.
+
 ## v1.77 · 2026-11-29
 
 **Für Spieler:** Neue Modelle, zweiter Teil: Brann trägt endlich Bart und Lederschürze, Hedda Hut, Kleid und Schürze, Hamund einen langen weißen Bart. Ihre Kleidung war durch einen Fehler nie zu sehen. Die Kirchenfenster leuchten nachts violett, Fässer sind bauchig mit Eisenreifen, die Hexenhütte ist das schiefste Haus von allen, und kleine Hängelampen haben echtes Lampenglas.
