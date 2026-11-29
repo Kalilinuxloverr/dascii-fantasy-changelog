@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.77 · 2026-11-29
+
+**Für Spieler:** Neue Modelle, zweiter Teil: Brann trägt endlich Bart und Lederschürze, Hedda Hut, Kleid und Schürze, Hamund einen langen weißen Bart. Ihre Kleidung war durch einen Fehler nie zu sehen. Die Kirchenfenster leuchten nachts violett, Fässer sind bauchig mit Eisenreifen, die Hexenhütte ist das schiefste Haus von allen, und kleine Hängelampen haben echtes Lampenglas.
+
+models after the videos, part two. Brann and Hedda never had their looks: their entries in NPC_LOOK stood behind a comment on the same line (a smith without beard or apron, a trader without hat or skirt). Now Brann wears beard, leather apron, bare arms and a belly, Hedda her hat, dress and apron, and Hamund has a look of his own (oilcloth, a long white beard). check.js now also finds table entries behind a comment. The church's glass glows at night (it was a violet too dark to see), barrels are casks that belly out between iron hoops, the witch's hut leans most of all and grows a turret's bent hat, small hanging lamps wear the lamp pane.
+
 ## v1.76 · 2026-11-29
 
 **Für Spieler:** Neue Modelle nach den Videos, erster Teil: Die Häuser stehen schief, ihre Dächer schwingen an der Traufe aus und hängen im First durch, Walmdächer sind spitze Hüte mit geknickter Spitze. Die Türme sind rund, aus Feldstein, mit Hexenhut, leuchtenden Fenstern und einer Tür. Laternen hängen in einem Eisenrahmen unter einer spitzen Haube, der Brunnen hat ein geschwungenes Schindeldach, und Baumkronen sind runde Laubmassen statt kantiger Klötze.
