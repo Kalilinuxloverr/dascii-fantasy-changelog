@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.87 · 2026-11-29
+
+**Für Spieler:** Im Startbild liegt jetzt ein richtiges Gehirn im gespaltenen Schädel: Aus beiden Hälften quillt rosa Masse, durch die sich dunkelrote Furchen winden wie bei einem echten Hirn. Darum die Schädelwand im Schnitt, mit Knochenplatten und rotem Mark, und die Hirnhäute. Die große glühende Kugel in der Wunde ist einer schmalen Glutnaht gewichen, damit man sieht, was im Kopf ist.
+
+a brain in the split head of the title (the user, 29.11.: "die startscreen animation verbessern also das innere vom kopf halt mit dem gehirn genauer"). Made with the project's team-polish skill: a performance-analyst set the budget (at most +6,000 triangles, +6 draws, 8 ms to build, no shadows from the inside), a technical-artist designed the cut faces (the wall of the skull in section: hard plates and red marrow full of pores; a dark red skin of membranes; built per half as grids, one mesh per material, no shadow). Its flat section of the brain lay on its edge from the title's camera and read as stripes, so the brain now swells out of each half: half an egg of it, lifted on the folds and sunk in the furrows, the furrows where a bent field of waves passes nought, pink matter with dark red furrows winding through it. The great glowing ball in the wound became a thin burning seam. Measured on an M4: the fiend +4,552 triangles, 5 ms to build, 4 draw calls fewer per frame (the inside casts no shadow), frame time unchanged (wide 4.8 ms, close 3.3 ms). Leaving the title also clears its layout classes.
+
 ## v1.86 · 2026-11-29
 
 **Für Spieler:** Der Startbildschirm ist aufgeräumt: Links steht eine ruhige Spalte mit Weiter, Einzelspieler und Mehrspieler, die Szene in der Mitte bleibt frei. Keine Tasten in Klammern mehr, nichts blinkt, alles ist zum Anklicken. Unter der gewählten Option zieht sich eine goldene Klinge heraus. Das App-Icon ist jetzt der rote Mond mit der Burg aus dem Titel. Auf dem iPhone das Symbol einmal vom Home-Bildschirm entfernen und neu hinzufügen, dann erscheint das neue.
