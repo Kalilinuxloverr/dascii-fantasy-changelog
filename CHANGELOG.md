@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.70 · 2026-11-29
+
+**Für Spieler:** Für die Fehlersuche gibt es ein Devgame: ein Ritter, dem nichts ausgeht und der nicht fällt. Es steht nur dem Entwickler offen und zählt für keine Bestenliste und keine Auszeichnung.
+
+the devgame. A sixth mode for a new knight, offered only while the workshop is open (at home always, live after its password): every store stays full (silver 9999, the rest 999, spent and back the same moment, devFill), and the knight does not fall (workshop: Unverwundbar, on by default). It goes on no board and earns no marks, and its kills and steps are not counted for the account. The workshop now opens on + # - held together instead of Ctrl + Alt + W; on the title the same keys ask for the password, after which the new knight's screen offers 6. Also: a speedrun knight the workshop was opened with no longer goes on the board (S.dev was set but never read). Selftest: modes
+
 ## v1.69 · 2026-11-28
 
 **Für Spieler:** In Aschenfurt sind die Fenster eines Hauses warm, solange jemand daheim ist, und dunkel, solange alle unterwegs sind. Wer abends heimkommt, macht Licht.
