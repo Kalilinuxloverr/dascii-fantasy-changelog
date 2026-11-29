@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.74 · 2026-11-29
+
+**Für Spieler:** Nachts ist die Wiese dunkelgrün statt grau-blau: das Gras nimmt nur noch ein wenig vom Himmel an, wie in den Videos.
+
+night grass after the videos (Video-Inspo V6a). At night the meadow and its blades take a quarter of the sky's colour instead of a half and keep their green, so the grass is dark green, not grey-blue. Vault: the camera stays at eye height for play (84 degrees upright is already as wide as the videos); low and wide only for shots, if wanted.
+
 ## v1.73 · 2026-11-29
 
 **Für Spieler:** Nachts liegt auf den Wegen Kopfsteinpflaster wie aus den Videos: kleinere Steine, gewölbt wie Kissen, lavendelfarben marmoriert, mit nassem Glanz und schwarzen Fugen. Die Häuser in Aschenfurt leuchten: Jedes Fenster glüht gelb in der Mitte und orange am Rand, mit Sprossen in zwei mal drei Scheiben, auch an den Giebelseiten. Wo niemand daheim ist, glimmt nur die Glut des Herdes.
