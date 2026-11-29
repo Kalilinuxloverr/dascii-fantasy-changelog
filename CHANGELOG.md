@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.76 · 2026-11-29
+
+**Für Spieler:** Neue Modelle nach den Videos, erster Teil: Die Häuser stehen schief, ihre Dächer schwingen an der Traufe aus und hängen im First durch, Walmdächer sind spitze Hüte mit geknickter Spitze. Die Türme sind rund, aus Feldstein, mit Hexenhut, leuchtenden Fenstern und einer Tür. Laternen hängen in einem Eisenrahmen unter einer spitzen Haube, der Brunnen hat ein geschwungenes Schindeldach, und Baumkronen sind runde Laubmassen statt kantiger Klötze.
+
+models after the videos, part one. Houses: gables sway (the eaves kick out, the ridge sags, the gable peaks rise and lean out, each roof its own way), hipped roofs are pointed hats with drawn-in sides, a brim and a bent tip (45 percent higher than before: a point hides nobody), every roof wears shingles whatever its slope (roofM; a steep one was taken for a wall), the whole house leans by up to four percent, the chimney stands askew with its foot deep in the roof. The tower is round, of field stone, under a witch's hat, with three barred windows winding up it and a door (it was a square shaft with merlons). The lantern hangs in a frame of iron bars under a pointed cap on a leaning post with a stone foot (it was a glowing cube on a stick). The well's roof sways. Foliage is lit as round masses (clump with radial normals; the birch is made of clumps, not twenty-sided balls), and at night leaves are dark and a little blue. Churches and chapels keep their straight roofs.
+
 ## v1.75 · 2026-11-29
 
 **Für Spieler:** Nachts liegt der Mond auf den Kanten der Dachschindeln: Die Dächer glänzen leicht lavendel, statt als schwarze Fläche im Himmel zu stehen.
