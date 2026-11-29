@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.71 · 2026-11-29
+
+**Für Spieler:** Im Haus von oben liegt rundherum wieder alles im Dunkeln, und der Blick ist steiler. Räume, die aneinanderstoßen, haben keine Wand mehr dazwischen, und Möbel lassen sich bündig in die Ecken stellen. Regen und Schnee hängen in der Welt statt vor den Augen. Die Kamera bei Grimms Ankunft bleibt über dem Dach. Das Devgame steht jetzt direkt beim neuen Ritter.
+
+what the user found in the house and the rain. Seen from above inside the house all round it is dark again (houseDark: the rooms you stand in and those joined to them; the letter pass blanks every cell whose world point lies outside, names and sparks out there too), and the angle is steeper (61 degrees, not 47). Rooms that meet have no wall between them. Furniture in a room snaps from the room's middle and stands flush at its walls; the walls and pieces you built are weighed by their own size, not by the grown footprint a walking body needs, so a bed goes into the corner. A shot's camera keeps above every roof along its whole way, not only where it starts (it sank up to six into the roof when Grimm first came). Rain and snow move with the world when you turn (uOff: where last frame's middle went). The devgame stands on the new knight's screen; 6 asks for the workshop's password and starts it. Selftest: house
+
 ## v1.70 · 2026-11-29
 
 **Für Spieler:** Für die Fehlersuche gibt es ein Devgame: ein Ritter, dem nichts ausgeht und der nicht fällt. Es steht nur dem Entwickler offen und zählt für keine Bestenliste und keine Auszeichnung.
