@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.72 · 2026-11-29
+
+**Für Spieler:** Die Nacht in der Bildansicht nach den Videos: dunkel mit leuchtenden Inseln, Schatten in Ultramarin statt Violett, ein weicher Lichthof um alles, was leuchtet, und die Ferne versinkt im Dunkel statt in hellem Dunst. Hof und Aschenfurt haben einen blauen Nachthimmel mit Lavendelwolken.
+
+the night after the videos (Video-Inspo V1). The picture's night tone sinks (gamma, a real black), shadows go to ultramarine instead of violet while lit windows stay orange and grass green, a second wide soft glow rounds everything that shines, the vignette is stronger, the fog at night is dark instead of a pale haze. Home, Ashford, Bellhall, the plain and the moods of chapters 1 and 2 have a blue night sky with lavender clouds; at night the sky's ground takes little of the third colour (blue and teal made azure) and its horizon glow is lavender, not red. Measured in Ashford, upright: median 53 to 20, darkest tenth 27 to 6, saturation .62 to .77. The morning is unchanged. Selftest look: the night rules of the videos (sky 18 to 90, stone bluish) instead of the old ones (sky the brightest thing, stone grey).
+
 ## v1.71 · 2026-11-29
 
 **Für Spieler:** Im Haus von oben liegt rundherum wieder alles im Dunkeln, und der Blick ist steiler. Räume, die aneinanderstoßen, haben keine Wand mehr dazwischen, und Möbel lassen sich bündig in die Ecken stellen. Regen und Schnee hängen in der Welt statt vor den Augen. Die Kamera bei Grimms Ankunft bleibt über dem Dach. Das Devgame steht jetzt direkt beim neuen Ritter.
