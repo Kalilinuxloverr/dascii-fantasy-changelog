@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.85 · 2026-11-29
+
+**Für Spieler:** Feuer brennt jetzt wie Feuer: ein kleiner gelbweißer Kern unten, ein oranger Körper, rote Zungen, die zur Spitze hin dunkel werden. Vorher brannte das Lagerfeuer als weißer Kegel mit riesigem Schein. Fackeln haben einen Kopf aus pechgetränkten Lumpen unter einem Eisenband und eine schmale, hohe Flamme.
+
+fire that burns like fire. In the picture view every fire is three billboards added onto each other (render.js FLAME_FS); their colour hung only on how deep inside a point lay, times 1.5, so laid over each other they burnt white from the logs to the tips and the glow made a great white cone of it (the user, 29.11.). Now by height as a fire burns: a small white-yellow heart low in the middle, an orange body, red tongues darkening at their tips, a little breathing; the side tongues weaker (uK 0.62), the middle one a little lower. The torch has a head of rags soaked in pitch under an iron band and a tall narrow flame (it carried a campfire's flame on a stick).
+
 ## v1.84 · 2026-11-29
 
 **Für Spieler:** Die Tiere sind neu gebaut: Reh, Fuchs, Hase, Katze, Ziege, Schaf, Moorkuh und Ratte haben jetzt Muskeln an Schulter und Keule, einen Kopf mit Stirn, Schnauze und Ohren, und Hinterbeine mit dem Knick nach hinten. Das Fell glänzt nicht mehr wie Plastik. Der Fuchs trägt eine buschige Lunte mit weißer Spitze, das Schaf ein Vlies aus Locken, die Katze einen Ringelschwanz. Das Aschehuhn steht endlich auf zwei Beinen, mit Kamm und Schwanzfedern.
