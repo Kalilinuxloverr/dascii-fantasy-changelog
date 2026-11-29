@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.98 · 2026-11-29
+
+**Für Spieler:** Drei Oberflächen aus den Vorbild-Videos: In der Kristallgrotte zieht sich ein Netz blau glühender Adern durch den Fels am Boden, auf der Violetten Ebene leuchten die Fugen zwischen den losen Platten kalt cyan, und in der Hohlen Burg fließt Lava zwischen blau marmorierten Platten.
+
+three surfaces of the reference videos (vault/Video-Inspo.md V6). The ground shader takes uGlow per place (veins, seams, lava in the zone table): in the crystal grotto a net of electric blue veins over the rock underfoot (Voronoi edges bent by noise, pulsing, only in patches, with a faint halo); on the Violet Plain the seams between the loose plates shine a cold cyan; in the Hollow Keep the seams between the slabs are lava, orange to yellow and drifting, wider, throwing a glow onto the slab edges, between the blue marbled slabs the night already gave them. The selftest: the named beasts of v1.97 could walk into other sections' places (a goblin in the smoked nest): play() marks them slain for the rest of the test; the wisp section clears a fall left over from another.
+
 ## v1.97 · 2026-11-29
 
 **Für Spieler:** Am Pranger in Aschenfurt hängen Steckbriefe: Gustav der Ungewaschene, Lieselotte, Herr Krummbein, der Graf von Gestern, Onkel Moder und Mutter Zwölfauge, drei auf einmal. Jeder geht nachts in seinem Gebiet um, größer und viel zäher als seinesgleichen. Erlegst du einen, bekommt sein Steckbrief einen roten Stempel, und am Brett wartet das Kopfgeld. Wer alle sechs holt, ist Kopfgeldjäger.
