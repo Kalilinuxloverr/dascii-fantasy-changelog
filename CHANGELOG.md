@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.75 · 2026-11-29
+
+**Für Spieler:** Nachts liegt der Mond auf den Kanten der Dachschindeln: Die Dächer glänzen leicht lavendel, statt als schwarze Fläche im Himmel zu stehen.
+
+moonlit roofs (Video-Inspo V6b). At night the raised edges of the slate shingles take a lavender-blue gleam (the sky's second colour in it), so a roof reads as rows of shingles instead of a black shape against the sky.
+
 ## v1.74 · 2026-11-29
 
 **Für Spieler:** Nachts ist die Wiese dunkelgrün statt grau-blau: das Gras nimmt nur noch ein wenig vom Himmel an, wie in den Videos.
