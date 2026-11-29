@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.102 · 2026-11-29
+
+**Für Spieler:** Bleibst du stehen, landet deine Krähe vor dir, ein wenig links, wo du sie sitzen siehst, und nicht mehr irgendwo hinter deinem Rücken.
+
+the crow lands where you see her. Standing still a while, she came down at whatever point of her circle round you she had reached, often behind your back; now she lands before you and a little to the left (P.fa - 0.55, at 6), in sight in the picture view. Selftest crow: she does not land behind you.
+
 ## v1.101 · 2026-11-29
 
 **Für Spieler:** Klaus singt jetzt auch von deiner Krähe, mit ihrem Namen, und davon, wie viele Gesuchte vom Brett du erlegt hast. Fällst du in Light-Hardcore, greifst du an der Stelle zuerst dein Bündel und nicht das Kreuz daneben. Vorher kam man an das Bündel nicht mehr heran. Irrlichter fängst du jetzt aus jeder Richtung; wer nach Norden oder Süden ging, scheuchte sie vorher auf, als würde er rennen. Nach einem Ortswechsel schleudert die Laterne nicht mehr; der Pfosten der Krähe bleibt an seinem Platz; ein Haus um einen größeren Innenhof behält seine Tür nach draußen. Im Mehrspieler sehen Gäste die Gesuchten groß und hören ihren Namen, und gefangene Irrlichter bleiben ihnen. Die Unterarme in der Bildansicht sind zum Ellbogen hin voller und am Handgelenk schmal, eher Arm als Rohr.
