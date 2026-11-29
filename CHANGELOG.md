@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.95 · 2026-11-29
+
+**Für Spieler:** Beim ersten Besuch bleibt der Hinweis stehen, wenn du das Handy drehst; vorher sprang ein halb fertiges Hauptmenü an seine Stelle. Ein Haus von früher, dessen Räume einen Hof ganz umschließen, behält seine Tür nach draußen und nicht die in den Hof. Ein Todesstoß lässt keinen alten Blitz mehr am Himmel aufleuchten, auch nicht bei klarem Wetter. Steht die Grafik auf niedrig, spart sich das Spiel das Sortieren der Schatten, die es dann gar nicht gibt. Von oben im eigenen Haus verschwindet jetzt auch der Balken über der Südtür mit ihrer Wand.
+
+what a fresh reviewer found in v1.80 to v1.91 (the big check of 29.11.). (1) On the first visit, turning the phone or resizing the window put a half-built main menu over the notice, whose buttons the notice's guard then swallowed: the resize redraws the main screen only once the notice is accepted. (2) A house from before whose eight rooms close round an empty yard could keep, as its one door, the door into that yard: a side opens to the outside only if the cell beyond it is not closed in on all four sides (openSide, used for counting, keeping and adding doors; the walls round the yard still stand). (3) A death blow or the boss's beam flashed the last bolt again at its old place, also out of a clear sky: a bolt is made only for a flash of the storm, and shows for 0.45 s after (boltAt). (4) shadowLod walked the scene even with no shadows (graphics low): it returns at once. (5) A hut that could not move yet got its one-door migration before it had rooms, and two doors after: the migration waits for the rooms. (6) The beam over a south door stayed standing over the doorway seen from above inside: the door is cut away with its wall (yard and village). Selftest: a ring of rooms in house, a new section bolt.
+
 ## v1.94 · 2026-11-29
 
 **Für Spieler:** Wo du fällst, steht danach ein Holzkreuz auf einem Erdhügel. Seine Inschrift sagt, wer schneller war, und fällst du am selben Fleck noch einmal, wie oft schon: für jedes Mal eine Kerbe im Querholz.
