@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.96 · 2026-11-29
+
+**Für Spieler:** Die Irrlichter im Nebelmoor lassen sich fangen. Geh auf eines zu, es treibt vor dir her, aber langsamer, als du gehst; wer rennt, ausweicht oder zuschlägt, scheucht es hoch und davon. Drei Irrlichter leuchten in einer Irrlichtlaterne, die du auf deinem Hof bauen kannst, kalt und blau. Morwen kauft sie auch, acht Silber das Stück.
+
+will-o'-wisps to catch (vault/Fünf Sachen 2.md, the fourth of five). The wisps that drift over the land (seven in the Mistmoor, three elsewhere) can be caught now (updateWisps): walk up to one and within 3.6 it is yours; while you walk within 12 it drifts ahead of you at 9, slower than you walk (15); whoever runs (faster than 20), rolls or strikes within 22 scares it up and away, rising till it is gone. S.wisp is carried (CARRY: hardcore loses it, the bundle keeps it). Three of them, two wood and an ore make a wisp lamp for the yard (wisplamp, in the catalogue from the start, under yard): a cage of iron on a post with three cold lights in it and a blue light round it. Morwen buys them, eight silver each. In the inventory with what they are good for. Selftest section wisps.
+
 ## v1.95 · 2026-11-29
 
 **Für Spieler:** Beim ersten Besuch bleibt der Hinweis stehen, wenn du das Handy drehst; vorher sprang ein halb fertiges Hauptmenü an seine Stelle. Ein Haus von früher, dessen Räume einen Hof ganz umschließen, behält seine Tür nach draußen und nicht die in den Hof. Ein Todesstoß lässt keinen alten Blitz mehr am Himmel aufleuchten, auch nicht bei klarem Wetter. Steht die Grafik auf niedrig, spart sich das Spiel das Sortieren der Schatten, die es dann gar nicht gibt. Von oben im eigenen Haus verschwindet jetzt auch der Balken über der Südtür mit ihrer Wand.
