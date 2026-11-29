@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.92 · 2026-11-29
+
+**Für Spieler:** Der Mond schaut zu. Seine Augen folgen dir über das Land, für ein Foto zwinkert er, wenn du fällst, lacht er, und hast du einen seiner Großen erschlagen, zieht er einen Tag lang eine saure Miene.
+
+the moon watches (vault/Fünf Sachen 2.md, the first of five new things in the user's style). Its eyes follow you across the land: the light in each slit moves with where you stand against the place's arrival point, along the face's own axis, and looks down onto the land. In the photo mode it shuts one eye and holds the wink for the picture; when you fall it laughs, eyes squeezed into arches, its mouth gaping, bobbing in the sky; when one of its great ones falls it keeps a sour face for a day of the clock (S.sour), its grin bent into hanging corners with the needles still in it. Sky shader uniforms uMood (look x, y, wink, laugh) and uSour; moonMood (game.js) runs in every mode, the photo mode too. Selftest section moonmood. The big check of the evening: the selftest in all six modes; in the devgame two checks counted costs, which it refills (devFill): they skip it now. The old wishes in the vault checked against the code and ticked.
+
 ## v1.91 · 2026-11-29
 
 **Für Spieler:** Bei Gewitter zuckt jetzt ein echter Blitz über den Himmel: ein gezackter, weißer Strahl mit einem Ast und blauem Schein, der hinter den Dächern einschlägt, wenn der Donner kommt.
