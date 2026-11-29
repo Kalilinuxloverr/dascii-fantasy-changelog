@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.73 · 2026-11-29
+
+**Für Spieler:** Nachts liegt auf den Wegen Kopfsteinpflaster wie aus den Videos: kleinere Steine, gewölbt wie Kissen, lavendelfarben marmoriert, mit nassem Glanz und schwarzen Fugen. Die Häuser in Aschenfurt leuchten: Jedes Fenster glüht gelb in der Mitte und orange am Rand, mit Sprossen in zwei mal drei Scheiben, auch an den Giebelseiten. Wo niemand daheim ist, glimmt nur die Glut des Herdes.
+
+cobbles and windows after the videos (Video-Inspo V2, V3). At night the path stones are smaller (cells of 3.3, not 5), domed like cushions, marbled lavender on indigo, with a wet sheen on the crown and joints near black; the morning keeps its slabs. Every window pane glows yellow in its middle and orange at its rim (material option pane: the glow is measured on each face by its own coordinates, which bake now keeps for windows; merged into a house, the object's middle was the house's), barred into two by three; 86 percent of windows are lit, gable ends have windows too, and an empty home glows orange like a hearth's embers instead of black. The core glow of lanterns no longer adds light to a pane that is dark. Selftest: the coach test takes the best of three moments of the ride (how the rider turns varied the light a run in three); npcs: the ember colour.
+
 ## v1.72 · 2026-11-29
 
 **Für Spieler:** Die Nacht in der Bildansicht nach den Videos: dunkel mit leuchtenden Inseln, Schatten in Ultramarin statt Violett, ein weicher Lichthof um alles, was leuchtet, und die Ferne versinkt im Dunkel statt in hellem Dunst. Hof und Aschenfurt haben einen blauen Nachthimmel mit Lavendelwolken.
