@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.91 · 2026-11-29
+
+**Für Spieler:** Bei Gewitter zuckt jetzt ein echter Blitz über den Himmel: ein gezackter, weißer Strahl mit einem Ast und blauem Schein, der hinter den Dächern einschlägt, wenn der Donner kommt.
+
+a bolt in the sky (Video-Inspo V4). In rain the lightning was only light; now the picture view draws a bolt with each flash: a jagged trunk from the clouds to the land and one branch off it (midpoint displacement across the view), 260 to 340 before the eye and within its view, a ribbon turned to the eye, white and added onto the night with a blue glow round it, flickering with the flash and gone with it, made anew each time. The selftest's water check read the shallows 1.74 to 3.1 times the deep over its patch, by what the earlier parts leave behind; its bar is 1.6 now (1.8 was set for the old nine pixels).
+
 ## v1.90 · 2026-11-29
 
 **Für Spieler:** Laub liegt jetzt als kleiner Haufen mit verstreuten Blättern im Gras, nicht mehr als flache orange Scheibe.
