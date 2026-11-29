@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.84 · 2026-11-29
+
+**Für Spieler:** Die Tiere sind neu gebaut: Reh, Fuchs, Hase, Katze, Ziege, Schaf, Moorkuh und Ratte haben jetzt Muskeln an Schulter und Keule, einen Kopf mit Stirn, Schnauze und Ohren, und Hinterbeine mit dem Knick nach hinten. Das Fell glänzt nicht mehr wie Plastik. Der Fuchs trägt eine buschige Lunte mit weißer Spitze, das Schaf ein Vlies aus Locken, die Katze einen Ringelschwanz. Das Aschehuhn steht endlich auf zwei Beinen, mit Kamm und Schwanzfedern.
+
+the animals built anew (the user, 29.11.: "die tiere sehen schlecht aus"). beast() is grown from curves as the horse is: a trunk lofted from rump to chest (closed: the old one showed a hole in its chest), the belly drawn up, shoulder and haunch swelling out of it, a neck from the chest, a skull with brow, cheeks and muzzle, wet eyes, a nose, ears as leaves with a dark hollow, legs with a knee or hock, a thin cannon and a hoof or paw. Standing, the hind legs bend back at the hock (bend -1, a little longer than their reach). A matte coat: texture 22, hair drawn fine and hardly shining (the sleek horse's coat, 19, made glossy toys of them). The fox has a brush with a white tip, the cat a curling tail, the cow a tuft and horns out, the goat horns swept back and a beard, the sheep a fleece of small curls and a dark face, the moor cow is as dark as peat. The ash hen stood on four legs: bird() gives it two, a comb, a wattle, a beak, wings and a fan of tail feathers. The still parts are merged per material (bake): fewer draws than before. The selftest finds the skull by a tag. Its water check measured inside one glyph since the letters grew (v1.82): the same shallows read 30 or 78 by the zoom; now it averages over the patch the water round the point allows.
+
 ## v1.83 · 2026-11-29
 
 **Für Spieler:** Wände wie in The Forest: Geh im Haus an eine Wand und mach daraus eine geschlossene Wand, eine Tür oder ein Fenster, an jeder Seite, auch an den Giebeln. Ein Haus hat nur noch eine Tür, wo du sie willst. Die letzte Tür lässt sich nicht zumauern, und wer einen Raum vor die einzige Tür baut oder den Raum mit ihr abreißt, bekommt eine neue. Dein Haus von vorher behält die Tür des ersten Raums. Zwischen zwei Räumen hängt kein Balken mehr in der Luft, die Decke läuft durch, und die Lampe hängt an einem Pfosten statt vor der Tür.
