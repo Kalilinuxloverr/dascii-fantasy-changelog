@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.93 · 2026-11-29
+
+**Für Spieler:** Neben deinem Haus im Krähenhain sitzt eine Krähe auf einem Pfosten. Gib ihr an drei Tagen je einen Fisch, dann gehört sie dir: Sie fliegt mit dir, setzt sich neben dich, wenn du stehen bleibst, krächzt, wenn sich etwas anschleicht, und legt dir manchmal morgens etwas Glänzendes vor die Tür. Grimm weiß, wie sie heißt. Alle Krähen haben jetzt Flügel, die spitz zulaufen und sich beim Sitzen flach an den Leib legen, einen Schnabel, der sich zur Spitze biegt, und schwarzes Gefieder mit blauem Schimmer.
+
+a crow of your own (vault/Fünf Sachen 2.md, the second of five). A wild crow sits on a crooked post by your house in the Crowgrove (crowThings, yard.js). It takes one fish a day, raw or fried; on the third day it is yours and you know its name (Agathe, Kunigunde, Mathilda or Hedwig), and the next letter from Grimm says he knew it once. It flies with you round about you at a few strides (crowTick), lands beside you when you stand still a while, circles over the roof when you are inside, stays out of caves and houses that are other places; when a foe comes within 70 it caws, once for each, and then holds its beak for 20 seconds; of a morning, by the day's number, it now and then leaves silver, a lump of ore or a button on a scrap of cloth before your house (glint). An achievement, Friend of Crows. Found on the way: the post looked for its place with buildFree and stood in its own way, so it moved on at every rebuild; now it does not count itself. And every crow is new: they were built to be seen from above, with wings like boards that hung down when they sat; now the wings are flattened cones, broad at the shoulder and running to a point, upright and flat along the flank when it sits with the tips crossed over the tail (poseWings, Euler order ZYX), a bill bent down at the tip, a darker coat with the blue sheen at the rim. Selftest section crow.
+
 ## v1.92 · 2026-11-29
 
 **Für Spieler:** Der Mond schaut zu. Seine Augen folgen dir über das Land, für ein Foto zwinkert er, wenn du fällst, lacht er, und hast du einen seiner Großen erschlagen, zieht er einen Tag lang eine saure Miene.
