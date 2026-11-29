@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.97 · 2026-11-29
+
+**Für Spieler:** Am Pranger in Aschenfurt hängen Steckbriefe: Gustav der Ungewaschene, Lieselotte, Herr Krummbein, der Graf von Gestern, Onkel Moder und Mutter Zwölfauge, drei auf einmal. Jeder geht nachts in seinem Gebiet um, größer und viel zäher als seinesgleichen. Erlegst du einen, bekommt sein Steckbrief einen roten Stempel, und am Brett wartet das Kopfgeld. Wer alle sechs holt, ist Kopfgeldjäger.
+
+wanted posters (vault/Fünf Sachen 2.md, the fifth of five). By the pillory on the square of Ashford stands a roofed board (wantedboard) with three posters at a time out of six (WANTED, game.js): Gustav the Unwashed (a ghoul of the Mistmoor), Lieselotte (a she-wolf of the Raven Pass), Mister Crookleg (a goblin of the crystal grotto), the Count of Yesterday (a skeleton of the Blind Abbey), Uncle Mould (a crawler of the poison lake), Mother Twelve-Eyes (an aufhocker of the grotto), each with a few dry lines and its bounty. When foes roam, once a visit, the named one is sent into its place 70 to 95 away (wantedTick): 3.5 times the life, 1.4 times the blow, 2.5 times the poise, drawn 1.4 times as big; coming within 45 you hear its name. Slain, it is marked; its poster gets a red stamp across it, the bounty waits at the board, and when it is paid the next poster goes up. An achievement for all six, Bounty Hunter. Selftest section wanted.
+
 ## v1.96 · 2026-11-29
 
 **Für Spieler:** Die Irrlichter im Nebelmoor lassen sich fangen. Geh auf eines zu, es treibt vor dir her, aber langsamer, als du gehst; wer rennt, ausweicht oder zuschlägt, scheucht es hoch und davon. Drei Irrlichter leuchten in einer Irrlichtlaterne, die du auf deinem Hof bauen kannst, kalt und blau. Morwen kauft sie auch, acht Silber das Stück.
