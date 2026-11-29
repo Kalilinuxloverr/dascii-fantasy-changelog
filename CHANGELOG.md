@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.80 · 2026-11-29
+
+**Für Spieler:** Die Bildansicht läuft leichter: Das Bild wird nur noch so groß nachbearbeitet, wie es gerechnet wird, und der Lichthof kommt aus einem kleinen Zwischenbild. Die Grafikkarte hat pro Bild etwa ein Drittel weniger zu tun. Es fallen kein Schnee und keine Asche mehr, in keiner Ansicht.
+
+a lighter picture view, no snow. Measured on an M4 at 1512 x 945 (2x), graphics high: the GPU spent 10 to 11 ms a frame, 4.6 on the scene and 4.3 on the post pass, 2.4 of those on the glow alone (28 looks into the whole picture for every pixel of the Retina canvas). Now in the picture view (not in the photo mode) the canvas is only as big as the picture is drawn and the browser stretches it (picCanvas, builtPic: resize on a change), and the glow is gathered from a quarter-size picture of the bright parts (glowMat, rtGlow): the post pass takes 1.6 ms, a frame 12.6 instead of 15.2. No ash and no snow fall any more, in any view (the user, 29.11.); snow on the ground stays where it is snowy. The photo mode switches to the full canvas at once (photoStart resizes).
+
 ## v1.79 · 2026-11-29
 
 **Für Spieler:** Dein eigenes Haus trägt jetzt das Dach der Dorfhäuser: höher, mit Schindeln und einer Traufe, die ausschwingt. Räume in einer Reihe teilen sich weiter einen geraden First.
