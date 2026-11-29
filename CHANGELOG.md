@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.90 · 2026-11-29
+
+**Für Spieler:** Laub liegt jetzt als kleiner Haufen mit verstreuten Blättern im Gras, nicht mehr als flache orange Scheibe.
+
+leaves in a heap, not a disc. leafpile was one sphere pressed to 0.22 of its height: by day an orange disc lying on the grass like a sticker. Now a low heap in two colours with nine single leaves blown off it, lying every which way.
+
 ## v1.89 · 2026-11-29
 
 **Für Spieler:** Schneller: Kleine Dinge und solche weit weg werfen keinen Schatten mehr, wo man ihn ohnehin nicht sähe. Im Dorf sind das halb so viele Schatten-Durchgänge und insgesamt ein Drittel weniger Zeichenaufrufe pro Bild. Die Schultern der Leute sind flacher und fallen weicher in die Arme.
