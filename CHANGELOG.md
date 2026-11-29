@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.94 · 2026-11-29
+
+**Für Spieler:** Wo du fällst, steht danach ein Holzkreuz auf einem Erdhügel. Seine Inschrift sagt, wer schneller war, und fällst du am selben Fleck noch einmal, wie oft schon: für jedes Mal eine Kerbe im Querholz.
+
+a cross where you fell (vault/Fünf Sachen 2.md, the third of five). When the knight falls (markFall, game.js), the spot is kept in S.graves: the place, where, how often, who was quicker. A fall within 9 of a cross adds to it; twelve at most, the oldest goes. Each stands in its place (fallThings, with the bundle and the stools in refreshThings): two laths askew on a heap of earth, a notch in the crossbar for each time (fallcross). Its inscription: who was quicker; the second time, again who; from the third, how many times, and that one should keep away from this place, and he does not. Not for a guest (the world is someone else's), not in ultra hardcore (the knight is gone), not indoors. Selftest section falls.
+
 ## v1.93 · 2026-11-29
 
 **Für Spieler:** Neben deinem Haus im Krähenhain sitzt eine Krähe auf einem Pfosten. Gib ihr an drei Tagen je einen Fisch, dann gehört sie dir: Sie fliegt mit dir, setzt sich neben dich, wenn du stehen bleibst, krächzt, wenn sich etwas anschleicht, und legt dir manchmal morgens etwas Glänzendes vor die Tür. Grimm weiß, wie sie heißt. Alle Krähen haben jetzt Flügel, die spitz zulaufen und sich beim Sitzen flach an den Leib legen, einen Schnabel, der sich zur Spitze biegt, und schwarzes Gefieder mit blauem Schimmer.
