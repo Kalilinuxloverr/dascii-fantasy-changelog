@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.88 · 2026-11-29
+
+**Für Spieler:** Die Leute sehen nicht mehr aus wie Schaufensterpuppen: Die Schultern fallen rund in die Arme statt als Knauf daneben zu stehen, die Arme hängen am Körper, die Ärmel fallen gerade statt wie zwei Trompeten, und Stoff glänzt nicht mehr wie Plastik. Marktstände haben eine Stoffmarkise, die zwischen schiefen Stangen durchhängt und vorn in Zacken endet, mit einer Laterne darunter. Der Karren rollt auf großen Speichenrädern mit Eisenreif, die Zäune stehen schief mit spitzen Pfosten.
+
+people that are not shop dummies, a market of cloth and spoked wheels (the user, 29.11.: "die modelle bissl mehr mühe bitte"). The arm stood beside a narrow chest with a knob on top: now a shoulder slopes from the chest into the arm (not under pauldrons or plate, not on the starved), the top of the upper arm is flatter, the arms hang closer at rest (0.06 instead of 0.1). Sleeves of cloth flared to 0.78 above and below the elbow, two trumpets stacked: now 0.6; a robe's wide sleeve 0.82 instead of 1.05. Woven cloth shines less (0.12 instead of 0.3; metal and brass keep theirs). The market stall has an awning of cloth in six stripes that sags between crooked poles, the back ones taller so it falls to the front, a row of points hanging from its front edge, a lamp hung under it. The cart rolls on two big wheels with eight spokes, a hub and an iron tyre, its shafts resting on the ground. The fence has pointed posts leaning each its own way and rails sagging between them.
+
 ## v1.87 · 2026-11-29
 
 **Für Spieler:** Im Startbild liegt jetzt ein richtiges Gehirn im gespaltenen Schädel: Aus beiden Hälften quillt rosa Masse, durch die sich dunkelrote Furchen winden wie bei einem echten Hirn. Darum die Schädelwand im Schnitt, mit Knochenplatten und rotem Mark, und die Hirnhäute. Die große glühende Kugel in der Wunde ist einer schmalen Glutnaht gewichen, damit man sieht, was im Kopf ist.
