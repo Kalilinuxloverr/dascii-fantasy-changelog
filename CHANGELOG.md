@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.119 · 2026-11-30
+
+**Für Spieler:** Die Ausweichrolle ist eine Rolle: Der Ritter taucht nach vorn, zieht sich zusammen, überschlägt sich einmal und steht wieder; vorher duckte er sich nur und blinkte. Mitspieler rollen genauso. In Aschenfurt liegen hinter drei Häusern kleine Kräutergärten mit Zaun; das Dorf hatte keinen einzigen Zaun.
+
+a real roll, and gardens in Ashford. The dodge roll was a duck and a blink: rollPose (render.js) tucks the knight in (knees to the chest, arms round them, head down), turns him once over forward about the middle of the tucked body and lifts him by his hull so he rolls on the ground, never through it; no blinking while he rolls. A friend's roll is counted out here the same way (his game only says that he rolls). Selftest roll. Ashford had not one fence: three small herb gardens behind houses, towards the wall (VGARDENS), one fence long and one deep, the corners meeting.
+
 ## v1.118 · 2026-11-30
 
 **Für Spieler:** Der Knochenkönig sieht aus wie in der Vorlage: ein Schädel mit runden, dunklen Augenhöhlen, rotem Glühen darin, Nasenloch und Zähnen (er hatte Lider und eine Nase), weiße Rippen auf dem schwarzen Gewand (sie waren schwarz auf schwarz) und der Mantel über Schoß und Knien bis zum Boden (vorher lagen fleischige, helle Schenkel frei). Klaus, das Gerippe mit Hut, bekommt denselben Schädel.
