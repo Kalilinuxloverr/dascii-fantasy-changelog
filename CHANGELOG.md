@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.106 · 2026-11-30
+
+**Für Spieler:** Alle glühenden Augen sind rund, auch in Kapuzen, unter Helmen und bei den vielen Augen des Hohlen; vorher glühten sie als Sechsecke. Glöckner, Sammler und die anderen Gestalten in Kutten haben jetzt dieselben Krallenhände aus Knöcheln und dunklem Horn wie die übrigen Monster statt weißer Spieße.
+
+the rest of the monsters' eyes and hands. Every glowing eye still built of twenty faces (in a hood, under a great helm, the many eyes of the Hollow, the beasts' heads) glowed as a hexagon; they are rounder spheres now. The shapes in cowls with claws (the Bellringer, the Collector) wear cloth and so had the people's hand with white spikes; a clawed hand is creatureHand now whatever it wears, with claws of horn. The fiend keeps its split skull: it is only on the title picture, tuned there.
+
 ## v1.105 · 2026-11-30
 
 **Für Spieler:** Am Anfang: Äste und lose Steine ums Lager lassen sich jetzt wirklich aufheben. Sie lagen da, aber das Spiel fand sie nie. Ums Feuer liegen mehr davon, und es gibt sie auf jeder Grafikstufe. Das Irrlicht im Lager zeigt, was das Lager als Nächstes braucht: einen Ast oder Stein zum Aufheben, dann die Werkbank, dann den Bauplan. Es setzt sich genau auf die Stelle und erlischt, wenn du dort stehst, statt zu einem leeren Platz zu führen und gleich wieder aufzutauchen. Die Karte ist ruhiger: Die Wiese ist kein Meer aus Zeichen mehr, Bäume, Büsche und Felsen sind je ein Buchstabe, Werkbank und Bauplan sind eingezeichnet, die Auftragsmarke zeigt am Anfang auf die Werkbank, und Truhen im Unerforschten bleiben dunkel.
