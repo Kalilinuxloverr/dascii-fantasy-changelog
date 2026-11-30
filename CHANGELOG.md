@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.109 · 2026-11-30
+
+**Für Spieler:** Körper statt Puppenröhren: Rumpf und Glieder sind aus feineren Formen mit Muskeln, mit Bizeps und Trizeps, Unterarmbeugern, Oberschenkel mit dem Wulst über dem Knie, Wade und Schienbein, Brust, Brustbein, Schulterblättern und der Rinne der Wirbelsäule. Bei Monstern deutlich, unter Kleidung leicht, unter Plattenrüstung gar nicht. Die Arme hängen nicht mehr an einem Zapfen: Der Rumpf reicht auf Schulterhöhe bis zum Arm, und eine runde Schulter geht mit dem Arm mit.
+
+bodies instead of puppet tubes (the user's choice after v1.108). Torso and limbs are drawn through more rings (smoothPf; the torso 24 sides, a limb 14) and the muscles swell on them where they lie (BODY_BUMP): biceps and triceps, the forearm's flexors, the quadriceps with its drop over the knee and the hamstrings, the calf in two heads and the shin's edge; on the torso the pectorals, the breastbone, the shoulder blades, the groove of the spine, the lats and the waist. How much shows (MK): bare skin all, a starved thing 0.8, cloth 0.45, mail 0.35, plate and bare bone nothing. The arms hung from a peg: the torso reaches out to the arm at the height of the shoulders (a girdle in the torso's bump) and a deltoid rides on each arm. A goblin is 11,500 triangles, a villager 14,300, built in 3 to 5 ms; the village at night (1920 x 1200, high, nine people) 9.1 to 9.4 ms a frame. Selftest faces checks the muscles and the budget. Selftest coach: the rags in raven black measure 18 or 27 from run to run, alike in v1.106 and v1.109; the black shape it guards against was 0 to 5, so the line is 15, not 18. The black void in a deep hood is faceted again (a smooth one was tried in v1.107).
+
 ## v1.108 · 2026-11-30
 
 **Für Spieler:** Die Hände der Leute sind Hände: Handballen, Finger in drei Gliedern mit Knöcheln, ein Daumen und kurze helle Nägel statt runder Röhren. Handschuhe und Panzerhandschuhe bleiben, wie sie waren.
