@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.121 · 2026-11-30
+
+**Für Spieler:** Treppen haben echte Höhe: Die Treppe zur Hohlen Burg hat acht Stufen bis auf Kniehöhe, oben führt ein Absatz durch das Portal bis hinter das Tor, innen geht es wieder hinab in die Halle. Du steigst hinauf, die Sicht steigt mit, Gegner stehen auf ihrer Stufe; über das Geländer kommst du nicht. Auf Trittsteinen im Bach und auf Bootsstegen stehst du oben, nicht im Wasser darunter. Nach der Ausweichrolle blinkt der Ritter nicht mehr kurz nach.
+
+stairs with real height, part one (vault/Treppen Und Höhenstufen.md). Things you stand on carry in KIND a function h(lx, lz) of their top in their own frame; heightAt (world.js) takes the highest, standAt never a rail. The knight (P.h), every figure (moveActor), the first-person eye, the lantern, the roll and whatever stands on a riser (place: the door, the bars) rise with it; up goes at most STEP_UP 2.2 a step, for foes too (climbs), down always (you drop, you glide up). Risers block only by their height (no footprint), a rail is a height of 60. The keep's stairs: eight real steps to 4.8 (they were 0.34 each, a ramp), a landing on through the portal past the gate (keeplanding), stairs down into the hall inside (a bone pile moved off them). Stepping stones (1) and jetties (1.5). The roofs check measures above the step one stands on. Selftests stairs and roll put off a story that starts on the way. The last 0.04 s of the dodge's grace no longer blink.
+
 ## v1.120 · 2026-11-30
 
 **Für Spieler:** Bei der Blinden Abtei fällt am Waldrand ein Wasserfall in einen Teich; der Bach läuft quer über die Lichtung, wo du ankommst, über Trittsteine am Weg und neben der Kutsche in den Wald.
