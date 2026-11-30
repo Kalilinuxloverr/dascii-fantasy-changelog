@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.117 · 2026-11-30
+
+**Für Spieler:** Die Fenster der Kirche in Glockenhall sind aus Bleiglas in Violett, Blau und Rosa, mit steinernem Mittelpfosten; die Rosette hat einen Steinring und ein Herz aus anderem Glas. Sev sitzt am Feuer, das Gewand fällt als ein Tuch über die Knie bis zum Boden; vorher standen zwei Röhren um die Schienbeine.
+
+leaded glass and a robe over the knees (Plan 2.0, L7 and 2.9). The church's lancets were one flat violet with a black cross: bands of glass in three colours (violet, blue, rose), leaded between, a stone mullion, the point in rose; the rose window gets a stone ring and a heart of other glass. Sev sitting low by the fire: the robe over his shins was two tubes; one cloth now falls from both knees to the ground, round over the knees. Seats looked at (Sev, Paffer, the Bone King): no cloth through a seat. The pass walls are masonry as in the template, the striped rock face is gone; leaves lie everywhere already.
+
 ## v1.116 · 2026-11-30
 
 **Für Spieler:** Hufe und Pfoten: Rehe, Ziegen, Kühe und Schafe stehen auf gespaltenen Hufen mit Kronrand und Afterklauen statt auf schwarzen Röhren; Fuchs, Katze, Wolf und Hase auf Pfoten mit Ballen und vier Zehen, die Jäger mit kleinen Krallen. Am Fuß von Häusern, Mauern und Türmen wachsen Moospolster, Gras und Farne.
