@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.122 · 2026-11-30
+
+**Für Spieler:** Das Land ist nicht mehr flach: Im Krähenhain liegen südwestlich der Hütte zwei sanfte Hügel. Du gehst hinauf und hinab, oben siehst du über das Land; Gras, Bäume, Steine, Tiere und Gegner stehen auf dem Hang.
+
+hills, in one land first (vault/Treppen Und Höhenstufen.md, part two). A land may have Z.hills [[x, y, r, h]] in the world: round and soft; groundAt (world.js) goes into heightAt, and standAt takes the ground under a rail. The flat ground stays; over it lies a fine grid (1.6) painted with the ground's own material, only where the land rises and a hair above the flat (syncHills, its texture coordinates following the ground's window). Grass tufts, the far wood, blood, every thing (place) and figure (moveActor) stand on it; footOf measures knee and head from where a thing stands. The Crowgrove: two hills (14 and 9) south-west of the hut, where nothing is built (at a house they lift 0.12 at most, at a way 0.63). The stairs selftest walks over one and finds grass on it.
+
 ## v1.121 · 2026-11-30
 
 **Für Spieler:** Treppen haben echte Höhe: Die Treppe zur Hohlen Burg hat acht Stufen bis auf Kniehöhe, oben führt ein Absatz durch das Portal bis hinter das Tor, innen geht es wieder hinab in die Halle. Du steigst hinauf, die Sicht steigt mit, Gegner stehen auf ihrer Stufe; über das Geländer kommst du nicht. Auf Trittsteinen im Bach und auf Bootsstegen stehst du oben, nicht im Wasser darunter. Nach der Ausweichrolle blinkt der Ritter nicht mehr kurz nach.
