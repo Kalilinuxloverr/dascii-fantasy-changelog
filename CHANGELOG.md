@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.107 · 2026-11-30
+
+**Für Spieler:** Menschengesichter von nah: Die Köpfe der Leute sind keine Eier mehr. Sie haben eine Nase vom Brauenansatz bis zur Spitze mit Nasenflügeln, Augen in ihren Höhlen mit Augapfel, Iris, Pupille und Lid, geschlossene Lippen, Kinn und Wangenknochen. Die Haut der Leute ist glatter, sie sah aus der Nähe wie zerknittertes Papier aus. Brauen sind schmaler, die Lippen tragen kein Stoffmuster mehr. Odilas Tuch über den Augen ist ein Tuch statt eines eckigen Klumpens, und Klaus hat unter seinem Hut denselben Schädel wie die anderen Toten.
+
+people's faces up close. The villagers' heads were eggs with a nose of balls, lips of striped cloth, eyes of woven white and a skin that read as crumpled paper. sculptHead carves a person's face too (o.human): a nose from the brow down to its tip and wings, the eyes a little in, closed lips and the line between them (their own colour, a shade redder), cheekbones, chin, the angle of the jaw, in finer rings over the face (44 x 40). Eyeball, iris and pupil are smooth and wet (tex 17) instead of cloth, the lid higher (lower, every face looked sleepy), the brows slimmer. People's skin in the shader is finer (cloth with tex 13: grain .42, depth .13, relief .18). Odila's cloth over her eyes is faceted cloth, not a lump of twenty faces; Klaus (a skeleton in a hat) is carved as the other dead. Selftest faces: villagers' heads carved, no woven eye whites.
+
 ## v1.106 · 2026-11-30
 
 **Für Spieler:** Alle glühenden Augen sind rund, auch in Kapuzen, unter Helmen und bei den vielen Augen des Hohlen; vorher glühten sie als Sechsecke. Glöckner, Sammler und die anderen Gestalten in Kutten haben jetzt dieselben Krallenhände aus Knöcheln und dunklem Horn wie die übrigen Monster statt weißer Spieße.
