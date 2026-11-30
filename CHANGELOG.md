@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.115 · 2026-11-30
+
+**Für Spieler:** Wo die Wiese an einen Weg oder Platz stößt, liegt ein ausgefranster Rand aus getretener Erde; das Gras lief vorher wie ausgeschnitten bis an die Steine. Wegränder sind dichter: Grasbüschel, Farne und kleine Steine wachsen und liegen am Rand, einen Schritt neben den Steinen.
+
+verges (Plan 2.0, 2.2 and 2.6). Where the meadow meets a way or a square the ground shader lays a ragged rim of trodden earth (the grass ran up to the stones as if cut out); beside a way the grass grows thick with ferns and small stones (EDGE_DET), a step off the stones (a way's stones are laid whole past the cell's edge, and a tuft lay on them). Capes measured against the legs standing, walking and running (the knight in three armours, Grimm, the revenant, the Nachzehrer): not one of 6,300 points of cloth inside a leg; nothing to mend there.
+
 ## v1.114 · 2026-11-30
 
 **Für Spieler:** Tiere von nah: Die Nase sitzt flach und feucht glänzend vorn auf der Schnauze statt als schwarze Kugel, eine dunkle Maullinie läuft von der Nase zur Backe, und das helle Kinn hängt nicht mehr wie eine Wurst unter dem Maul.
