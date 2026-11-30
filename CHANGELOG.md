@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.110 · 2026-11-30
+
+**Für Spieler:** Kleidung der Leute: Die Ärmel liegen am Arm an und fallen in Falten, statt als Säcke abzustehen; die Puffschulter ist schmaler. Kittelröcke und Kettenhemden hängen in Falten, die zum Saum hin tiefer werden. Das Webmuster des Stoffs liegt nur noch als feiner Schimmer darüber, nicht mehr in Streifen.
+
+people's clothes ("gogo mach passend"). The sleeves stood off the arm as two bags (from the front they read as boards): they follow the arm now, six folds down it, a little wider at the cuff (drapeGeo 0.56/0.58 above the elbow, 0.5/0.57 below, 18 sides), no deltoid under a sleeve and a slimmer puff at the shoulder seam. The tunic's skirt and the mail shirt hang in folds that deepen towards the hem (SKIRT_FOLDS) instead of a smooth cone. The weave of living cloth is fainter (depth .18 for .3, relief .32 for .4); at .12 raven-black rags at the coach window fell under the line where the rider is seen. Selftest coach: the camera took the window on the lamp's side or the shaded one depending on where the head sat against the coach's middle (18 or 27 from run to run, already in v1.106); it looks through both now and the lit one counts, so the line is 18 again (v1.109 had lowered it to 15).
+
 ## v1.109 · 2026-11-30
 
 **Für Spieler:** Körper statt Puppenröhren: Rumpf und Glieder sind aus feineren Formen mit Muskeln, mit Bizeps und Trizeps, Unterarmbeugern, Oberschenkel mit dem Wulst über dem Knie, Wade und Schienbein, Brust, Brustbein, Schulterblättern und der Rinne der Wirbelsäule. Bei Monstern deutlich, unter Kleidung leicht, unter Plattenrüstung gar nicht. Die Arme hängen nicht mehr an einem Zapfen: Der Rumpf reicht auf Schulterhöhe bis zum Arm, und eine runde Schulter geht mit dem Arm mit.
