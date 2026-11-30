@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.108 · 2026-11-30
+
+**Für Spieler:** Die Hände der Leute sind Hände: Handballen, Finger in drei Gliedern mit Knöcheln, ein Daumen und kurze helle Nägel statt runder Röhren. Handschuhe und Panzerhandschuhe bleiben, wie sie waren.
+
+people's hands. A bare hand (cloth, rags) was a ball for a palm and four tubes; it is creatureHand now without claws, with short pale nails of its own (NAIL, smooth): palm, fingers in three joints with knuckles, a thumb on its mound. Gloves (mail) and gauntlets (plate) keep handOf.
+
 ## v1.107 · 2026-11-30
 
 **Für Spieler:** Menschengesichter von nah: Die Köpfe der Leute sind keine Eier mehr. Sie haben eine Nase vom Brauenansatz bis zur Spitze mit Nasenflügeln, Augen in ihren Höhlen mit Augapfel, Iris, Pupille und Lid, geschlossene Lippen, Kinn und Wangenknochen. Die Haut der Leute ist glatter, sie sah aus der Nähe wie zerknittertes Papier aus. Brauen sind schmaler, die Lippen tragen kein Stoffmuster mehr. Odilas Tuch über den Augen ist ein Tuch statt eines eckigen Klumpens, und Klaus hat unter seinem Hut denselben Schädel wie die anderen Toten.
