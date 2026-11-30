@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.118 · 2026-11-30
+
+**Für Spieler:** Der Knochenkönig sieht aus wie in der Vorlage: ein Schädel mit runden, dunklen Augenhöhlen, rotem Glühen darin, Nasenloch und Zähnen (er hatte Lider und eine Nase), weiße Rippen auf dem schwarzen Gewand (sie waren schwarz auf schwarz) und der Mantel über Schoß und Knien bis zum Boden (vorher lagen fleischige, helle Schenkel frei). Klaus, das Gerippe mit Hut, bekommt denselben Schädel.
+
+the Bone King as in IMG_6274 (Plan 2.0, L6). A flag bones gives a skull's face without a bare body: round deep sockets, the glow small in them, no lids, no muzzle, a nose hole, the jaw of bone; legs and ribs of bone (his ribs were black on his black robe). Any seat now lays the robe over the knees and down to the ground, not only the low one: on his throne the king's pale fleshy thighs lay bare. Klaus gets the same skull. Compared to their templates: the pass and its gate, the keep's stair, the chain tower are close; the violet plain follows the video (V6) on purpose.
+
 ## v1.117 · 2026-11-30
 
 **Für Spieler:** Die Fenster der Kirche in Glockenhall sind aus Bleiglas in Violett, Blau und Rosa, mit steinernem Mittelpfosten; die Rosette hat einen Steinring und ein Herz aus anderem Glas. Sev sitzt am Feuer, das Gewand fällt als ein Tuch über die Knie bis zum Boden; vorher standen zwei Röhren um die Schienbeine.
