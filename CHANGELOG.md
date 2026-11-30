@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.120 · 2026-11-30
+
+**Für Spieler:** Bei der Blinden Abtei fällt am Waldrand ein Wasserfall in einen Teich; der Bach läuft quer über die Lichtung, wo du ankommst, über Trittsteine am Weg und neben der Kutsche in den Wald.
+
+falling water at the Blind Abbey. A waterfall at the edge of the wood east of where you arrive, its pool, and a brook (ABROOK) across the clearing, over the way under two stepping stones and past the coach into the trees. Only Crowgrove, Ashford and Bellhall had brooks; the other lands have water of their own kind (the moor, the coast, the poison lake, the keep's lava).
+
 ## v1.119 · 2026-11-30
 
 **Für Spieler:** Die Ausweichrolle ist eine Rolle: Der Ritter taucht nach vorn, zieht sich zusammen, überschlägt sich einmal und steht wieder; vorher duckte er sich nur und blinkte. Mitspieler rollen genauso. In Aschenfurt liegen hinter drei Häusern kleine Kräutergärten mit Zaun; das Dorf hatte keinen einzigen Zaun.
