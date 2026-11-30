@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.112 · 2026-11-30
+
+**Für Spieler:** Dein Haus hat menschliche Maße: Die Wände waren nur 1,70 m hoch und die Tür 1,30 m, der Ritter stand einen Kopf darüber. Jetzt Wände von 2,50 m, eine Tür von 2 m, Fenster auf Augenhöhe; die Häuser in Aschenfurt aus denselben Teilen ebenso. An der Haustür bringt dich E hinein und wieder hinaus. Die Tür zur Wand umbauen geht an der Wand daneben. Im ersten Raum stehen eine Werkbank für Werkzeuge und ein Werktisch, an dem du das Haus einrichtest: Bett, Truhe, Tisch, Kleiderständer, Kamin, Küche. Wer auf dem Heimweg hängen blieb, ging dort ins Haus, wo er stand, unsichtbar, und E klopfte bei ihm an, manchmal an deiner eigenen Tür. Jetzt geht jeder an seiner eigenen Tür hinein.
+
+your house, as seen at 16:05 on 30.11. "i bin irgendwie zu groß": a room's walls were 17 high, its door 13, its ceiling 16.7, and the knight is 17.6; now ROOM_H 25, the door 20, the panes at a man's eyes, lamp, poster, ceiling and roof with them (the houses of Ashford are built of the same parts). "mit E reingehen": E at the door gave the wall's menu (the whole wall's reach tied with the door's, and the wall came first); the door has its own close reach now and takes you in or out (doorThing, throughDoor); the side still changes at the wall beside it. "innen einen craftingtable für indoor sachen und den für werkzeuge": in the first room a workbench (craftMenu) and a worktable (furnishing: the board's HOUSE group without rooms), by the walls where nothing stands (houseBenches). The knock at your own door: Hanno or Morwen went inside wherever their way ended; held up at your walls they stood unseen before your door and E knocked on them. They go in at their own door now. Selftest home; house changes a door from the wall beside it.
+
 ## v1.111 · 2026-11-30
 
 **Für Spieler:** Äste und lose Steine sieht man jetzt: Statt vier dünner, dunkler Stäbchen im Gras liegt ein Haufen heller, trockener Äste über Kreuz, und lose Steine liegen als helles Häufchen da, auch nachts.
