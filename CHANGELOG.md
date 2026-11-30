@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.114 · 2026-11-30
+
+**Für Spieler:** Tiere von nah: Die Nase sitzt flach und feucht glänzend vorn auf der Schnauze statt als schwarze Kugel, eine dunkle Maullinie läuft von der Nase zur Backe, und das helle Kinn hängt nicht mehr wie eine Wurst unter dem Maul.
+
+animals up close. The nose was a black ball standing on the muzzle: flat on its end now and wet (NOSE_WET, smooth and glossy); a dark line of the mouth runs on each side from the nose back to the cheek; the pale chin is smaller and close under the jaw (it hung there like a sausage).
+
 ## v1.113 · 2026-11-30
 
 **Für Spieler:** Die Augen der Tiere tragen einen feuchten Glanzpunkt; vorher waren es stumpfe schwarze Knöpfe.
