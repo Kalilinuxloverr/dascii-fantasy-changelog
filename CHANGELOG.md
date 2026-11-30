@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.111 · 2026-11-30
+
+**Für Spieler:** Äste und lose Steine sieht man jetzt: Statt vier dünner, dunkler Stäbchen im Gras liegt ein Haufen heller, trockener Äste über Kreuz, und lose Steine liegen als helles Häufchen da, auch nachts.
+
+twigs and loose stones you can see. A twig was four thin dark sticks (radius 0.09 to 0.13) flat in the grass, hidden by it ('äste sieht man nit'): it is a heap of seven pale dry sticks now, crossed, some forked, up to a hand high; loose stones a pale little heap of five.
+
 ## v1.110 · 2026-11-30
 
 **Für Spieler:** Kleidung der Leute: Die Ärmel liegen am Arm an und fallen in Falten, statt als Säcke abzustehen; die Puffschulter ist schmaler. Kittelröcke und Kettenhemden hängen in Falten, die zum Saum hin tiefer werden. Das Webmuster des Stoffs liegt nur noch als feiner Schimmer darüber, nicht mehr in Streifen.
