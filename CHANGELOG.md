@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.113 · 2026-11-30
+
+**Für Spieler:** Die Augen der Tiere tragen einen feuchten Glanzpunkt; vorher waren es stumpfe schwarze Knöpfe.
+
+the animals' eyes carry a wet glint (EYE_GLINT, on the eye's surface, its normal by the way the eyes look: forward on a hunter, to the side on the hunted); they were dull black balls that read as buttons.
+
 ## v1.112 · 2026-11-30
 
 **Für Spieler:** Dein Haus hat menschliche Maße: Die Wände waren nur 1,70 m hoch und die Tür 1,30 m, der Ritter stand einen Kopf darüber. Jetzt Wände von 2,50 m, eine Tür von 2 m, Fenster auf Augenhöhe; die Häuser in Aschenfurt aus denselben Teilen ebenso. An der Haustür bringt dich E hinein und wieder hinaus. Die Tür zur Wand umbauen geht an der Wand daneben. Im ersten Raum stehen eine Werkbank für Werkzeuge und ein Werktisch, an dem du das Haus einrichtest: Bett, Truhe, Tisch, Kleiderständer, Kamin, Küche. Wer auf dem Heimweg hängen blieb, ging dort ins Haus, wo er stand, unsichtbar, und E klopfte bei ihm an, manchmal an deiner eigenen Tür. Jetzt geht jeder an seiner eigenen Tür hinein.
