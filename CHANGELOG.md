@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.116 · 2026-11-30
+
+**Für Spieler:** Hufe und Pfoten: Rehe, Ziegen, Kühe und Schafe stehen auf gespaltenen Hufen mit Kronrand und Afterklauen statt auf schwarzen Röhren; Fuchs, Katze, Wolf und Hase auf Pfoten mit Ballen und vier Zehen, die Jäger mit kleinen Krallen. Am Fuß von Häusern, Mauern und Türmen wachsen Moospolster, Gras und Farne.
+
+hooves, paws and the foot of walls. A hoof was one black tube: cloven now, two toes with a cleft, the hairy rim of the coronet over them, the dewclaws behind; a paw was one ball: a pad and four toes in an arc, a hunter's with small claws. A new ground thing, moss (soft flat cushions), and at the foot of houses, walls and towers (WALLISH) moss, grass and ferns grow (WALL_DET; 35 cushions round the ten houses of Ashford). Fences are not strewn: one across a way would bar it; they are for places chosen by hand.
+
 ## v1.115 · 2026-11-30
 
 **Für Spieler:** Wo die Wiese an einen Weg oder Platz stößt, liegt ein ausgefranster Rand aus getretener Erde; das Gras lief vorher wie ausgeschnitten bis an die Steine. Wegränder sind dichter: Grasbüschel, Farne und kleine Steine wachsen und liegen am Rand, einen Schritt neben den Steinen.
