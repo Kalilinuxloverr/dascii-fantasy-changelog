@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.123 · 2026-12-01
+
+**Für Spieler:** Die Angelplätze stehen als J auf der Karte, auch dort, wo du noch nicht warst. Die Angel baust du an der Werkbank. Das Bild ist einen Strich heller, bei Tag und bei Nacht. Ein Dach über dem Kopf ist fertig, sobald ein Raum und ein Bett stehen, auch wenn das Bett draußen steht.
+
+fishing on the map, the first house, a notch brighter (1.12., while playing). "ich find nicht wo man angeln kann": the stools on the shore were on no map; they stand there now as J (gold), even where you have not been, and the legend names them where a place has one. "bett hab ich und haus und trotzdem ist die hauptquest 1 nicht fertig": the task asks for a room and a bed, but houseStands wanted the bed inside the room, and the building plan lets it stand outside; now a room and a bed anywhere will do (Grimm comes). "einen strich zu dunkel": the picture's last pass lifts everything a notch (1.08/1.04 to 1.16/1.12 by day/night); measured in the Crowgrove, mean light 77 to 82 by day, 16 to 19 at night.
+
 ## v1.122 · 2026-11-30
 
 **Für Spieler:** Das Land ist nicht mehr flach: Im Krähenhain liegen südwestlich der Hütte zwei sanfte Hügel. Du gehst hinauf und hinab, oben siehst du über das Land; Gras, Bäume, Steine, Tiere und Gegner stehen auf dem Hang.
