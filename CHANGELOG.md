@@ -2,6 +2,12 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.124 · 2026-12-01
+
+**Für Spieler:** Die Hügel im Krähenhain sieht man jetzt auch von oben: Die Seite nach Nordwesten liegt im Licht, die andere im Schatten. Auf der Karte stehen sie als ^, westlich der Hütte und etwas südlich, auf halbem Weg zum See. Rehe, Hasen und der Fuchs sind zurück im Krähenhain.
+
+the hills show from above, and on the map (1.12., "bin südwestlich da ist nichts"). They were there, and the eye's own view showed the slope; but from above the letters' grass knows only lit or in shadow (and by day the light is cut off at the top), so a slope looked like the plain. The cell pass now gets the hills (uHill) and shades the grass by its slope, light from the north-west as on a map (0.5 to 1.4); the picture's ground and tufts stay as they were. The map marks them ^ (thick at the top, thin at the foot), even where you have not been, and the legend names them. Found on the way: since 1.122 the Crowgrove had no deer, hares or fox; a comment in the middle of the line had swallowed its critters.
+
 ## v1.123 · 2026-12-01
 
 **Für Spieler:** Die Angelplätze stehen als J auf der Karte, auch dort, wo du noch nicht warst. Die Angel baust du an der Werkbank. Das Bild ist einen Strich heller, bei Tag und bei Nacht. Ein Dach über dem Kopf ist fertig, sobald ein Raum und ein Bett stehen, auch wenn das Bett draußen steht.
