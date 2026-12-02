@@ -2,6 +2,16 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.130 · 2026-12-02
+
+**Für Spieler:** Im Haus flackert nichts mehr: Die Lampe im Zimmer flackerte wie ein Lagerfeuer, und dein Ritter sprang dabei zwischen schwarz und hell. Jetzt brennt sie ruhig, und die Laterne hat kein Zufallsflackern mehr. Die Haustür schwingt nach innen auf, und man sieht sie offen stehen. Vorher stand sie mit der Kante zur Kamera, als steckte sie in der Wand.
+
+nothing flickers in the house, the door opens inward and shows (2.12., "immer noch am flackern und tür buggt in die wand").
+
+His pictures: in the house the knight black, then lit, then black. A figure is drawn only where more than 0.17 of light falls on it; the room's lamp flickered like a campfire (7 % on a sine and 5 % drawn anew each frame) and the lantern drew 4 % anew each frame, so about that edge the whole knight went black and pale by turns and the floor's letters with him (the measure in 1.128 had held the dice still and so missed it). The room's lamp burns steady (a fifth value in rfloor's light), the lantern has no dice and burns steady under a roof, fires flicker smoothly on two sines, and a figure fades in from 0.17 to 0.22 instead of jumping. In the house over 60 frames the floor moves by 0.16, frame to frame by 0.01.
+
+The door swung out to 94 degrees: edge-on to the camera, a thin line as if in the wall, and onto the knight just put outside. It swings in to 69 degrees and shows as a leaf standing in the room. Selftest: shut before E, open into the room after (house, smithy).
+
 ## v1.129 · 2026-12-02
 
 **Für Spieler:** Die Blumen im Gras sind wieder wie vorher. Rund ums Lager am Anfang liegen dafür etwa ein Viertel weniger Äste und Steine. Gefällte Bäume wachsen nach: zehn Minuten nach dem Fällen, sobald du nicht hinsiehst. Bisher kamen sie nur zurück, wenn du geschlafen hast.
