@@ -2,6 +2,14 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.129 · 2026-12-02
+
+**Für Spieler:** Die Blumen im Gras sind wieder wie vorher. Rund ums Lager am Anfang liegen dafür etwa ein Viertel weniger Äste und Steine. Gefällte Bäume wachsen nach: zehn Minuten nach dem Fällen, sobald du nicht hinsiehst. Bisher kamen sie nur zurück, wenn du geschlafen hast.
+
+the flowers as they were, a quarter fewer twigs and stones round the camp, felled trees grow back (2.12., "nein blumen passten eh meinte steine und stöcke am anfang ganz bissl weniger" · "und bäume sollen nachwachsen wenndas nicht eh so is").
+
+Flowers back to 1.127. DET.camp: 4 pickups of 8 tries, not 4 of 7, in an order that leaves enough on low graphics (counted round the camp: high 19 twigs and 27 stones instead of 25 and 36, low 8 and 8 instead of 8 and 14; the selftest wants 6 of each). Trees came back only when you slept (gone.clear) or reloaded, and before the first bed never: goneAt notes when one fell, and regrow (from clockTick) lets it stand again after ten hours of the clock, ten minutes of play, never before your eyes (more than 90 away, or another land). Checked in the page: felled pine, a stump; walked off, back, a pine. Selftest tools: not in sight, yes out of it.
+
 ## v1.128 · 2026-12-02
 
 **Für Spieler:** Der Wasserfall fällt wieder nach unten: Die Streifen liefen hinauf. Er fällt jetzt bis ganz hinunter in den Teich, der Bach oben liegt flach, und am Fuß sprüht Schaum statt einer hellen Scheibe. Weniger Blumen im Gras und weniger Kiesel im Bach, und die Kiesel sind grau: Sie sahen aus wie Dinge zum Aufheben. Beim Zoomen bleibt das Bild gleich hell. Vorher wurde der Boden bei einer Stufe um ein Drittel dunkler. Die Haustür geht erst auf, wenn du mit E hindurchgehst, und schließt sich hinter dir.
