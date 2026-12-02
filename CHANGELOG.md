@@ -2,6 +2,19 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.127 · 2026-12-02
+
+**Für Spieler:** Häuser betrittst und verlässt du wieder mit E an der Tür, wie früher die Hütte. Einfach hineinlaufen geht nicht mehr, auch in Aschenfurt nicht. Beim Hineingehen kippt die Kamera nicht mehr langsam nach oben (dabei flackerte das ganze Bild), sie steht sofort im Winkel für drinnen. Beim Hinausgehen genauso. Mehrspieler: Mitspieler und Gegner bewegen sich jetzt flüssig. Vorher ruckten sie bei jeder Nachricht, 15-mal in der Sekunde, und ihre Beine liefen ungleichmäßig.
+
+houses by E again, no flicker going in, smooth co-op (2.12., "und schau das multiplayer wirklich smooth läuft und im haus will ich wieder mit e reingehen einfach reinwalken ist komisch das war früher besser und wenn du reingehst und die kam hoch tilted dann flackert alles komplett").
+
+- A house is gone into with E at its door, not walked into. The doorway had been open since 1.43; E (throughDoor, 1.112) was only a second way. crossesDoor (yard.js) now refuses any step of the knight's that would take him into a room or out of one (game.js, both axes); Ashford's houses get the same door (doorThing); a guest may use doors.
+- The flicker: going in, the camera tilted from 47 to 61 degrees over a second and a half, and as the rows slid over the land every letter flipped (measured with the knight standing: the picture changed by 2.5 and 0.3 in turn until the camera settled, then 0). Through the door now the dark round the house and the angle change at once (after the cut 0.01 to 0.07).
+- Co-op: knights and monsters chased the last message (15 and 10 a second), a jolt at each, and legs that hurried and slowed with it. Now snapshot interpolation (msgTime, snapIn, snapAt): the sender's clock plus the smallest delay seen, drawn 110 ms (knights) or 150 ms (monsters) behind on a straight line between two messages; a jump stays a jump, a reloaded sender's clock starts anew. In node with 20 ms of jitter the spread of the step per frame went from 0.094 to 0.009 (ideal 0.333).
+- Selftest house: walking in and out without E fails, E at the door changes the view at once.
+
+Checks: check.js, i18n, mp-test; selftest house, home, places, village ok (12 s, one mode; the full run waits until the user is not playing).
+
 ## v1.126 · 2026-12-02
 
 **Für Spieler:** Mehrspieler: Ein Treffer oder eine Parade eines Gastes zählt nur noch, wenn er lebt, in derselben Gegend steht und der Gegner in Reichweite seiner Klinge ist, und nicht öfter, als eine Klinge schwingt. Vorher hätte ein Gast jeden Gegner und jeden Boss von überall aus treffen können.
