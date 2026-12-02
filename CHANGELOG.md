@@ -2,6 +2,14 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.128 · 2026-12-02
+
+**Für Spieler:** Der Wasserfall fällt wieder nach unten: Die Streifen liefen hinauf. Er fällt jetzt bis ganz hinunter in den Teich, der Bach oben liegt flach, und am Fuß sprüht Schaum statt einer hellen Scheibe. Weniger Blumen im Gras und weniger Kiesel im Bach, und die Kiesel sind grau: Sie sahen aus wie Dinge zum Aufheben. Beim Zoomen bleibt das Bild gleich hell. Vorher wurde der Boden bei einer Stufe um ein Drittel dunkler. Die Haustür geht erst auf, wenn du mit E hindurchgehst, und schließt sich hinter dir.
+
+the waterfall falls, fewer things that look like loot, the floor keeps its light when zooming, the door opens with E (2.12., "das sieht max komisch aus und er fließt aufwärts wos fallen sollte ... und es sind ein tick zu viel items" · "beim zoomen und gehen im haus flackert der boden hell dunkel und die tür soll erst nach E aufgehen").
+
+The fall's strokes ran up (- uTime); now down. Water falls where its face stands up (upright(): two cells up the screen it is higher), not above 5.5: the brook over the fall fell too and the fall's foot lay upright as a still pool. The foam plate (one flat glowing ball, a disc of beads in letters) is seven small tufts. Flowers a third fewer, pebbles half and grey. Zoom: the same rug measured 89 78 70 70 47 43 44 40 37 35 from 3 to 12 pixels (at 7 the bold went and the gain fell); the fine letters stay bold and inkGain matches the ramp's ink to 6 pixels: 74 71 69 69 65 63 62 57 53 50. Walking measured frame by frame: no flicker. The door swings open only after E (doorT), shut again after 1.4 s; selftest checks shut before E, open after (house, smithy).
+
 ## v1.127 · 2026-12-02
 
 **Für Spieler:** Häuser betrittst und verlässt du wieder mit E an der Tür, wie früher die Hütte. Einfach hineinlaufen geht nicht mehr, auch in Aschenfurt nicht. Beim Hineingehen kippt die Kamera nicht mehr langsam nach oben (dabei flackerte das ganze Bild), sie steht sofort im Winkel für drinnen. Beim Hinausgehen genauso. Mehrspieler: Mitspieler und Gegner bewegen sich jetzt flüssig. Vorher ruckten sie bei jeder Nachricht, 15-mal in der Sekunde, und ihre Beine liefen ungleichmäßig.
