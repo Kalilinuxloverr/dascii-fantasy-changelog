@@ -2,6 +2,26 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.125 · 2026-12-02
+
+**Für Spieler:** Große Prüfrunde: 17 Fehler gefunden und behoben. Die Hohle Burg hat wieder ihre zwei Fackeln mit kaltem Feuer an der Treppe. Seit 1.121 fehlten sie. Glockenhall, der Giftsee und die Gruft der Wache teilten sich die Namen ihrer Gruppen: Wer eine in einer Gegend besiegte, traf sie in den anderen nie. Jetzt hat jede Gegend ihre eigenen. Läuft ein Goblin aus der Gruppe des Goblinkönigs davon, zählt die Gruppe trotzdem als besiegt. Vorher kam der König zurück. Bauen: Brichst du den ersten Raum oder das erste Bett beim Setzen ab, bekommst du genau zurück, was du bezahlt hast (vorher mehr). Reißt du eine Truhe oder einen Kleiderständer ab, bekommst du zurück, was darin lag oder daran hing. Gefallen kannst du nichts mehr benutzen und keinen Trank mehr trinken. Torvin gibt sein Schwert auch, wenn du das Goblinnest ausgeräuchert hast. Sehr alte Spielstände (vor 0.83): Was du gebaut hast, zieht jetzt mit dem größeren Hain mit. Der Erfolg „Das Ende der Nacht“ kommt jetzt auch, wenn der Abspann nicht lief. Mehrspieler: Als Gastgeber siehst du wieder die Kapitelbilder und den Abspann. Gäste behalten Axt, Spitzhacke und Fische. Die Truhen des Gastgebers bleiben zu. Ein fremdes Spiel kann dein Bild nicht mehr einfrieren und deine Lobby nicht schließen. Nach einem abgebrochenen Eingabefenster (Lobby beitreten, Namen ändern) reagieren die Tasten wieder.
+
+a big round of checks (2.12., "mach mal einnfach eine große prüfrunde und bugfix runde"). Four readers went through saves and quests, combat and world, UI and co-op, lands and rendering; every finding was checked in the code before it was fixed.
+
+- The Hollow Keep's two cold-fire torches had stood behind the stairs' comment since 1.121. check.js now also catches a call or a plain table entry at the very end of a comment (it would have caught 1.121 and 1.122; no false alarm over 80 versions).
+- Bellhall, the Poison Lake and the Crypt of the Watch shared the pack ids g1-g3, so beating one beat them all; the lake's are now s1/s2, the crypt's w1-w3.
+- A pack member that ran off for good (goblin, imp) never closed its pack: the Goblin King came back. packDone runs when the last one falls or flees.
+- Building: putting back the discounted first room or bed refunded the full price (wood and stone could be multiplied); now exactly what was paid (lastPaid). Tearing down a chest or a stand destroyed what was in it; now it comes back.
+- The fallen could still talk (E) and drink (R); not any more, and a window left open closes when you rise.
+- Torvin's six goblins could not be had after smoking out the nest; the smoke counts.
+- Saves from before 0.83 never moved their built pieces (fresh() filled in yardK); load reads the save's own.
+- "The End of the Night" is also given by S.flags.finale, not only in the credits.
+- Co-op: the host threw at every chapter picture (CHAPTER.includes on an object), so no credits; guests lost axe, pick and fish (KIT); a guest could empty or fill the host's chests; an armour number out of range froze the picture; 'full' and 'you' were believed from anyone; a cancelled text form left mode 'dialog' with no window, keys dead.
+- Leaks: the walls' geometry on every zone change, the music's reverb and echo sends on every piece change.
+- Selftest: the clock checks read clockShown (a narrow window puts the hour in the hero's box).
+
+Checks: check.js, i18n (0/2091), mp-test, selftest sections places, saves, zones, clock, modes ok (16 s, one mode; the full run was stopped at the user's request, CPU at 108 degrees).
+
 ## v1.124 · 2026-12-01
 
 **Für Spieler:** Die Hügel im Krähenhain sieht man jetzt auch von oben: Die Seite nach Nordwesten liegt im Licht, die andere im Schatten. Auf der Karte stehen sie als ^, westlich der Hütte und etwas südlich, auf halbem Weg zum See. Rehe, Hasen und der Fuchs sind zurück im Krähenhain.
