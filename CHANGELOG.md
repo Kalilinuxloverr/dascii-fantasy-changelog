@@ -2,6 +2,14 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.135 · 2026-12-04
+
+**Für Spieler:** Mit K pfeifst du nach deinem Pferd: Steht es in derselben Gegend, kommt es und wartet ein paar Schritte hinter dir. Im Menü heißt es „Pferd rufen“.
+
+whistle for your horse (4.12., with the riding: "mach gern sachen die dazu passen").
+
+K (and "Pferd rufen" in the menu, for touch and pad) calls your horse when it stands in the same land: it waits 8 steps behind you, or to a side where there is room, never into a house or indoors. Selftest 'ride' checks it.
+
 ## v1.134 · 2026-12-04
 
 **Für Spieler:** In den Grauen Höhen des Krähenhains schläft der Aschendrache, ein Gegner abseits der Geschichte. Er beißt hart, und von Zeit zu Zeit bäumt er sich knurrend auf und speit Feuer dorthin, wo du gerade standst. Wer ihn bezwingt, bekommt viel Silber und die Auszeichnung „Drachentöter“.
