@@ -2,6 +2,22 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.134 · 2026-12-04
+
+**Für Spieler:** In den Grauen Höhen des Krähenhains schläft der Aschendrache, ein Gegner abseits der Geschichte. Er beißt hart, und von Zeit zu Zeit bäumt er sich knurrend auf und speit Feuer dorthin, wo du gerade standst. Wer ihn bezwingt, bekommt viel Silber und die Auszeichnung „Drachentöter“.
+
+the Ash Dragon (4.12., "bau viele sachen ohne zu fragen mach gern sachen die dazu passen"; "Drache als Gegner" from the list chosen on 30.11.).
+
+A boss outside the story in the Grey Heights of the Crowgrove (pack 'drache', world 902/141, an open spot of rock searched in the page). 620 life, a bite of 18, slow (9). Its fire (breathTick): from 10 to 40 away it rears for 0.9 s with a growl, then breathes for 1.4 s along the line to where you stood (44 long, 0.42 to either side), 35 % of its bite every 0.2 s; then rests 5 to 8 s. Built on the four-legged frame at 2.6: wings of three tattered sails, horns swept back, spines, embers in its throat. 300 silver and the mark "Drachentöter". The selftest spawns and kills it with every foe.
+
+## v1.133 · 2026-12-04
+
+**Für Spieler:** Hügel jetzt auch in Aschenfurt (östlich und westlich des Dorfs), in Glockenhall (drei über dem offenen Gras der Toten) und an der Salzküste (zwei Dünen hinter dem Ufer). Sie liegen nur dort, wo nichts gebaut ist und kein Weg und kein Wasser ist.
+
+hills in three more lands (4.12., "bau viele sachen ohne zu fragen mach gern sachen die dazu passen"; waiting since 1.124 for "weitere Gegenden").
+
+Aschenfurt two, Bellhall three, the Salt Coast two. The spots were searched in the page: open grass for 22 all round, no thing, path, plaza or water within reach, away from where you arrive; radii 16 to 20 so the slopes stay on that grass. The moor, the pass and the plain have no grass to stand them on (marsh, rock, paving): none there.
+
 ## v1.132 · 2026-12-04
 
 **Für Spieler:** Reiten: Bau einen Pferdestall (16 Holz, 4 Stein, 60 Silber), und Wenzel bringt ein Pferd vom Pass. Mit E sitzt du auf und ab. Zu Pferd bist du fast doppelt so schnell, mit Shift galoppierst du, ohne selbst außer Atem zu kommen. Vom Sattel aus wird nicht gekämpft: Ein Treffer wirft dich herunter. Das Pferd wartet, wo du absteigst, und steht am Morgen wieder vor seinem Stall. Freunde im Mehrspieler sehen dich reiten. Wächst ein Beet weiter oder bräunt ein Fisch am Spieß, wird nur dieses eine Ding neu gezeichnet. Vorher wurde die ganze Gegend neu aufgebaut, und das Bild stockte jedes Mal kurz. Häuser mit mehr als acht Räumen: Von oben liegt kein Raum mehr im Dunkeln.
