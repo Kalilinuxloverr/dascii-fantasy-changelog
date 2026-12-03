@@ -2,6 +2,14 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.136 · 2026-12-04
+
+**Für Spieler:** Weniger Arbeit, wenn dich etwas verfolgt: Die Karte, auf der Gegner ihren Weg zu dir suchen, wird ohne Umwege im Speicher berechnet. Die Wege bleiben genau dieselben.
+
+the chase map in fixed arrays (4.12., "schau bissl auf laptop"; P-05 of the night's reading).
+
+The map on which hunters find their way to you flooded its 49 by 49 squares through a Map and a new pair for each, up to nine times a second in a chase. Now two fixed arrays round you (NAV.dd, NAV.q, navD): the same order, the same sums in doubles. Checked square by square against the old reckoning in the Crowgrove, Aschenfurt and Bellhall: no square differs.
+
 ## v1.135 · 2026-12-04
 
 **Für Spieler:** Mit K pfeifst du nach deinem Pferd: Steht es in derselben Gegend, kommt es und wartet ein paar Schritte hinter dir. Im Menü heißt es „Pferd rufen“.
