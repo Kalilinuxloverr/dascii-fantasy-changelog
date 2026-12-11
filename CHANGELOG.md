@@ -2,6 +2,14 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.137 · 2026-12-11
+
+**Für Spieler:** Rauhnächte: Bis zum 6. Jänner liegt Schnee rund um Krähenhain, Aschenfurt und Glockenhall, auf den Fichten und Büschen. Auf dem Dorfplatz von Aschenfurt steht ein Christbaum mit Kerzen, roten Äpfeln und Strohsternen. Mehr folgt.
+
+the Rauhnächte begin, snow round home and a tree on the square (11.12., "maybe weihnachts event").
+
+From the 1st of December to Epiphany (real date; ?winter=1/0 to try) the Crowgrove, Aschenfurt, Bellhall and the road lie under snow. Only the picture asks lookAt(): the ground under it stays grass, so building, hills and what grows are unchanged, and green patches show through. Spruces carry snow on each tier, bushes a cap. No falling flakes (29.11.). The snow is shaded down (WSNOW 0.42) so the night stays darker than its sky. A Christmas tree with candles, red apples, straw stars and a star stands by the fire on Aschenfurt's square. Selftest 'winter': snowy look in and out of winter, the tree only in winter, free to walk up to; the hill and meadow grass checks expect fewer blades under snow.
+
 ## v1.136 · 2026-12-04
 
 **Für Spieler:** Weniger Arbeit, wenn dich etwas verfolgt: Die Karte, auf der Gegner ihren Weg zu dir suchen, wird ohne Umwege im Speicher berechnet. Die Wege bleiben genau dieselben.
