@@ -2,6 +2,17 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.139 · 2026-12-11
+
+**Für Spieler:** Wintermarkt: Auf dem Platz von Aschenfurt stehen zwei Stände mit Tannengirlanden und kleinen Lichtern. Glühwein heilt, Lebkuchen macht satt, und für zwölf Silber gibt es ein kleines Geschenk. Bring es jemandem im Dorf, jeder bedankt sich auf seine Art, einmal jeden Winter. Der Christbaum steht jetzt zwischen Brunnen und Feuer.
+
+the winter market (11.12., Rauhnächte; chosen: "Wintermarkt").
+
+Two stalls by the fire on Aschenfurt's square: mulled wine heals, gingerbread
+fills, a gift for twelve silver goes to one of eight villagers once a winter,
+each with their own thanks. The tree moves between fountain and fire (Fenn
+stood inside it). The Advent calendar starts over each winter.
+
 ## v1.138 · 2026-12-11
 
 **Für Spieler:** Adventskalender: Bei deinem Feuer im Krähenhain steht eine rote Truhe mit 24 Türchen und einem Kranz, dessen Kerzen nach den Adventsonntagen brennen. Jeden Tag geht ein Türchen auf, verpasste holst du nach. Hinter dem 24. wartet ein Mantel in Rauhnachtrot.
