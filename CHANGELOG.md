@@ -2,6 +2,26 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.142 · 2026-12-11
+
+**Für Spieler:** Ein Hund begleitet dich. Wenn Krümel wieder bei Hanno ist, stellt sich heraus, dass er Vater geworden ist, und der Kleinste läuft dir nach. Du gibst ihm einen Namen. Er bellt, wenn etwas auf dich zukommt, packt Gegner am Bein, bis sie taumeln (dann geht dein Hieb glatt durch), und bringt dir Silber, das herumliegt. Streicheln lässt er sich auch.
+
+Krümel is the pups' father (he is a he in Hanno's quest).
+
+## v1.142 · 2026-12-11
+
+**Für Spieler:** Ein Hund begleitet dich. Wenn Krümel wieder bei Hanno ist, stellt sich heraus, dass er Vater geworden ist, und der Kleinste läuft dir nach. Du gibst ihm einen Namen. Er bellt, wenn etwas auf dich zukommt, packt Gegner am Bein, bis sie taumeln (dann geht dein Hieb glatt durch), und bringt dir Silber, das herumliegt. Streicheln lässt er sich auch.
+
+a dog walks with you (11.12., chosen: "Hund als Begleiter").
+
+Once Krümel is home, Hanno offers one of her pups and you pick its name
+(Ruß, Funke, Asche). It joins the tamed companions (S.pets, kind 'dog'):
+it barks at foes coming within reach, grabs a non-boss foe every seven
+seconds so that it reels (and a blow then goes through as after a
+parry), fetches silver lying about and drops it at your feet, and can
+be petted. Its model is a beast with lop ears and a sabre tail (two
+small new options in beast()), its bark a synthesized sound.
+
 ## v1.141 · 2026-12-11
 
 **Für Spieler:** Das Gewitter kommt herunter. Wo es regnet, im Nebelmoor und eine Zeit lang über dem Krähenhain, fährt der Blitz jetzt auch neben dir in den Boden: Erst knistert die Luft und Funken steigen auf, dann schlägt er ein. Weg da oder durchrollen, er trifft auch Ghule. Wo er in leere Erde fährt, bleibt manchmal Blitzglas liegen, Hedda kauft es. Der Donner kommt jetzt nach dem Licht.
