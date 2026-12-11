@@ -2,6 +2,14 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.138 · 2026-12-11
+
+**Für Spieler:** Adventskalender: Bei deinem Feuer im Krähenhain steht eine rote Truhe mit 24 Türchen und einem Kranz, dessen Kerzen nach den Adventsonntagen brennen. Jeden Tag geht ein Türchen auf, verpasste holst du nach. Hinter dem 24. wartet ein Mantel in Rauhnachtrot.
+
+the Advent calendar (11.12., Rauhnächte; chosen: "Adventskalender").
+
+A red chest with 24 little doors by your fire in the Crowgrove (winter only), a wreath of fir on its lid whose four candles burn by the Sundays of Advent passed. E opens every door due up to today at once (S.advent, a bit per day; the missed ones open with today's), each with its goods (ADVENT in the new js/rauh.js): St Nicholas brings 80 silver, the 24th a cloak in Rauhnacht red (S.flags.mantel, a ninth cloth that only then can be chosen under looks: lookCount). Till Epiphany all 24 can be opened. Selftest 'advent': doors to the 11th give 135 silver and never twice, the cloak only after the 24th and never for a new knight, the chest free to walk up to.
+
 ## v1.137 · 2026-12-11
 
 **Für Spieler:** Rauhnächte: Bis zum 6. Jänner liegt Schnee rund um Krähenhain, Aschenfurt und Glockenhall, auf den Fichten und Büschen. Auf dem Dorfplatz von Aschenfurt steht ein Christbaum mit Kerzen, roten Äpfeln und Strohsternen. Mehr folgt.
