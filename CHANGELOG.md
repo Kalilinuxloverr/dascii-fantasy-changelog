@@ -2,6 +2,20 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.140 · 2026-12-11
+
+**Für Spieler:** Perchtenlauf: In den Rauhnächten ziehen von acht Uhr abends bis fünf Uhr früh Perchten durch den Krähenhain, mit Fellen bis zum Boden, geschnitzten Fratzen und Schellen am Gürtel. Man hört sie, bevor man sie sieht. Einmal jeden Winter führt sie die Schiache Percht an, gleich hinter deinem Hof. Wer sie bezwingt, nimmt ihre Maske mit und kann sie tragen. Dazu: Der Aschendrache ruft bei halbem Leben keinen Ghul mehr herbei.
+
+the Perchten run (11.12., Rauhnächte; chosen: "Perchtenlauf").
+
+From eight in the evening to five in the morning in the Rauhnächte, Perchten
+roam the Crowgrove: furs in hanging strands, a carved mask with ember eyes,
+teeth, tongue and curling horns, bells at the belt that jingle as they come.
+Once a winter the Ugly Percht (520 life, calls more Perchten at half) leads
+three of them just past the yard; its mask can then be worn from the look
+menu. Packs can now wait for their hour (when). The Ash Dragon no longer
+calls a ghoul with the Nachzehrer's words at half its life.
+
 ## v1.139 · 2026-12-11
 
 **Für Spieler:** Wintermarkt: Auf dem Platz von Aschenfurt stehen zwei Stände mit Tannengirlanden und kleinen Lichtern. Glühwein heilt, Lebkuchen macht satt, und für zwölf Silber gibt es ein kleines Geschenk. Bring es jemandem im Dorf, jeder bedankt sich auf seine Art, einmal jeden Winter. Der Christbaum steht jetzt zwischen Brunnen und Feuer.
