@@ -2,6 +2,23 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.143 · 2026-12-11
+
+**Für Spieler:** Unter der Gruft der Wache geht es weiter hinab. Wer den Grabwächter besiegt hat, findet neben seinem Sarg eine Treppe in die Tiefe Gruft, und die liegt bei jedem Abstieg anders: zwölf Gewölbe, verbunden durch Gänge, Tote in den meisten, eine Truhe in einem, und im entferntesten der Weg noch tiefer. Je tiefer, desto mehr und schlimmere Gegner, desto mehr in den Truhen. Alle fünf Ebenen wartet der Herr der Tiefe.
+
+the deep crypt, new rooms every time (11.12., chosen: "Gruft mit Zufallsräumen").
+
+Once the Grave Warden is beaten, stairs beside his tomb lead into the
+Deep Crypt (zone 'tiefe'). Each level grows from S.tg (level and seed):
+a 4 x 3 grid of vaults, a random tree of passages through all of them
+plus a loop or two, the start at random, the way down in the farthest
+vault, a chest in another. Decor keeps clear of every doorway, so no
+passage is ever shut (the selftest walks three seeds; thirty were
+walked by hand). Packs grow with depth; every fifth level the Lord of
+the Deep (a new boss) waits at the way down. New: the descent model,
+the achievement Bodenlos (ten levels), the level sent to a friend who
+joins.
+
 ## v1.142 · 2026-12-11
 
 **Für Spieler:** Ein Hund begleitet dich. Wenn Krümel wieder bei Hanno ist, stellt sich heraus, dass er Vater geworden ist, und der Kleinste läuft dir nach. Du gibst ihm einen Namen. Er bellt, wenn etwas auf dich zukommt, packt Gegner am Bein, bis sie taumeln (dann geht dein Hieb glatt durch), und bringt dir Silber, das herumliegt. Streicheln lässt er sich auch.
