@@ -2,6 +2,20 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.141 · 2026-12-11
+
+**Für Spieler:** Das Gewitter kommt herunter. Wo es regnet, im Nebelmoor und eine Zeit lang über dem Krähenhain, fährt der Blitz jetzt auch neben dir in den Boden: Erst knistert die Luft und Funken steigen auf, dann schlägt er ein. Weg da oder durchrollen, er trifft auch Ghule. Wo er in leere Erde fährt, bleibt manchmal Blitzglas liegen, Hedda kauft es. Der Donner kommt jetzt nach dem Licht.
+
+the storm comes down (11.12., chosen: "Gewitter mit Blitzen").
+
+Over rain zones a bolt now and then strikes the ground near you after a
+crackle and rising sparks. It hurts but never kills, a roll goes through,
+it fells foes it hits, and on bare earth it may leave Blitzglas, which
+Hedda buys for 25 silver. Never in safe places, the yard or with friends.
+Far bolts thunder a moment after the light; close bolts come down as a
+thin thread at the spot in the picture view. The bundle shows Blitzglas
+and the market gifts. The look test allows lighter snowy land in winter.
+
 ## v1.140 · 2026-12-11
 
 **Für Spieler:** Perchtenlauf: In den Rauhnächten ziehen von acht Uhr abends bis fünf Uhr früh Perchten durch den Krähenhain, mit Fellen bis zum Boden, geschnitzten Fratzen und Schellen am Gürtel. Man hört sie, bevor man sie sieht. Einmal jeden Winter führt sie die Schiache Percht an, gleich hinter deinem Hof. Wer sie bezwingt, nimmt ihre Maske mit und kann sie tragen. Dazu: Der Aschendrache ruft bei halbem Leben keinen Ghul mehr herbei.
