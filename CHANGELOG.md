@@ -2,6 +2,30 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.144 · 2026-12-11
+
+**Für Spieler:** An der Salzküste liegt ein Kahn im Seichten, zwischen den ertrunkenen Häusern. Setz dich hinein und rudere hinaus: Im Boot trägt dich nur das Wasser, und draußen auf dem Meer liegt die Möweninsel, kaum größer als ein Hof. Dort ist die Schifferin der Möwe hingekommen, deren Logbuch im Dorf liegt. Ihre letzte Seite liegt unter einem Stein, und eine Kiste wartet auch. Das Boot bleibt, wo du aussteigst.
+
+"jemand" on Gull Island, as the news calls the skipper a she.
+
+## v1.144 · 2026-12-11
+
+**Für Spieler:** An der Salzküste liegt ein Kahn im Seichten, zwischen den ertrunkenen Häusern. Setz dich hinein und rudere hinaus: Im Boot trägt dich nur das Wasser, und draußen auf dem Meer liegt die Möweninsel, kaum größer als ein Hof. Dort ist die Schifferin der Möwe hingekommen, deren Logbuch im Dorf liegt. Ihre letzte Seite liegt unter einem Stein, und eine Kiste wartet auch. Das Boot bleibt, wo du aussteigst.
+
+a boat on the Salt Coast (11.12., chosen: "Boot an der Salzküste").
+
+A punt lies in the shallows below the drowned village (clear of the
+houses). Get in and only water carries you (boatFree); get out where
+there is dry ground within a stride. Out at sea lies the Gull Island:
+the last page of the Möwe's log (her logbook is in the village), a
+cairn, her boat keel up, a chest (150 silver, two crystals). The boat
+waits where you left it (S.boatAt); leaving the coast in it sends it
+home. Seated in the boat, knees up, arms pulling; the eye sits low.
+No blows from the boat, no rolls, one rower only (not in coop).
+New: the rowboat model, the achievement Inselgast, a selftest section
+(row out, land, walk the island, use page and chest, row back), and
+pockets in the places walk for land only a boat reaches.
+
 ## v1.143 · 2026-12-11
 
 **Für Spieler:** Unter der Gruft der Wache geht es weiter hinab. Wer den Grabwächter besiegt hat, findet neben seinem Sarg eine Treppe in die Tiefe Gruft, und die liegt bei jedem Abstieg anders: zwölf Gewölbe, verbunden durch Gänge, Tote in den meisten, eine Truhe in einem, und im entferntesten der Weg noch tiefer. Je tiefer, desto mehr und schlimmere Gegner, desto mehr in den Truhen. Alle fünf Ebenen wartet der Herr der Tiefe.
