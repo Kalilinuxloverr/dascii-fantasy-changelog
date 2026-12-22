@@ -2,6 +2,47 @@
 
 Was sich von Version zu Version geändert hat. Die Versionen vor 0.19 entstanden, bevor es das Repository gab. Ab v1.23 steht bei jeder Version zuerst in einem Satz, was Spieler davon merken, darunter der volle Text.
 
+## v1.145 · 2026-12-22
+
+**Für Spieler:** Die Bildansicht ist gründlich überholt: Nichts wächst mehr durch Mauern, Dächer oder Fels. Farne, Moos und Bäume stehen nur noch, wo wirklich Platz ist, und was ineinander stand, ist ein Stück gerückt: Truhe und Kerzen in der Gruft, eine Laterne am Pass, ein Sitzstein in der Höhle, Möbel bei Ilsa und in der Schmiede. In der Ferne wechseln Bäume jetzt im Ganzen, statt in Punkte zu zerfallen, die Berge am Horizont haben keine Streifen mehr, und am Wasserfall fällt das Wasser in Strähnen über rohen Fels. Am Fuß von Häusern und Mauern liegt ein leichter Schatten auf dem Boden, Kanten tragen keinen dunklen Rand mehr, und der Schnee glitzert in runden Funken statt in weißen Strichen.
+
+the big 3D overhaul (22.12.): nothing through anything, cleaner far view.
+
+Overlaps, checked in every place with a footprint audit:
+- Strewn things (ferns, moss, logs, trees) are kept out of what is built
+  by its real footprint, not only its box: fronds against the ground a
+  model covers below the knee, a crown against what it has above the
+  crown's foot (render.js hitsBuilt, detReach, lowFoot). A grid of the
+  statics (world.js nearStatics) makes the query cheaper than before
+  (14.8 ms -> 2.4 ms per scatter pass at home).
+- Moved: the warden's chest and candles in the crypt, the pass lantern,
+  Paffer's seat stone, Ilsa's table and shelf, the smithy rack, the fire
+  in the first vault of the deep crypt (across from the stairs).
+
+Look:
+- Far trees swap whole at a distance of their own (FADE_PICK), near and
+  far shape by the same sum: no more clouds of dots in the fade band.
+- Far crowns keep round normals; the mountain band has no streaks.
+- The waterfall is raw rock, its water runs down in strands.
+- The ground darkens a little at the foot of houses and walls (alpha of
+  the ground colour, blurred footprints).
+- The sharpen is clamped (no dark rims round hard edges); snow glints
+  are round sparks, not white dashes.
+
+Frame times measured against v1.144 in the same views: equal within
+noise. Selftest green except modes (+#- asks for the password in a
+fresh profile; the same in v1.144).
+
+## v1.144 · 2026-12-11
+
+**Für Spieler:** An der Salzküste liegt ein Kahn im Seichten, zwischen den ertrunkenen Häusern. Setz dich hinein und rudere hinaus: Im Boot trägt dich nur das Wasser, und draußen auf dem Meer liegt die Möweninsel, kaum größer als ein Hof. Dort ist die Schifferin der Möwe hingekommen, deren Logbuch im Dorf liegt. Ihre letzte Seite liegt unter einem Stein, und eine Kiste wartet auch. Das Boot bleibt, wo du aussteigst.
+
+?clean=1 for recordings (asked for in marketing/WUENSCHE.md).
+
+No quest lights or rings over things, no names, marks or health bars
+over heads, and the HUD boxes (hud, map, quest) hidden. Without the
+switch nothing changes.
+
 ## v1.144 · 2026-12-11
 
 **Für Spieler:** An der Salzküste liegt ein Kahn im Seichten, zwischen den ertrunkenen Häusern. Setz dich hinein und rudere hinaus: Im Boot trägt dich nur das Wasser, und draußen auf dem Meer liegt die Möweninsel, kaum größer als ein Hof. Dort ist die Schifferin der Möwe hingekommen, deren Logbuch im Dorf liegt. Ihre letzte Seite liegt unter einem Stein, und eine Kiste wartet auch. Das Boot bleibt, wo du aussteigst.
